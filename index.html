@@ -980,7 +980,10 @@
           })
         });
 
-        if (!res.ok) throw new Error('HTTP ' + res.status);
+        const data = await res.json().catch(() => ({}));
+        if (!res.ok || String(data.success) === 'false') {
+          throw new Error(data.message || ('HTTP ' + res.status));
+        }
 
         showToast('Mensaje enviado. Gracias por escribir, te responderé pronto.');
         document.getElementById('contact-form').reset();
