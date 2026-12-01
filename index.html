@@ -720,8 +720,13 @@
 
         <!-- Formulario rápido de mensaje -->
         <div class="lg:col-span-6 no-print">
-          <form id="contact-form" onsubmit="handleContactSubmit(event)" class="bg-navy-900 border border-slate-800 rounded-2xl p-6 space-y-4">
+          <form id="contact-form" action="https://formsubmit.co/yeison.pizarro.editor@gmail.com" method="POST" class="bg-navy-900 border border-slate-800 rounded-2xl p-6 space-y-4">
             <h3 class="font-serif text-lg font-bold text-white">Enviar mensaje directo</h3>
+            <!-- Configuración de FormSubmit -->
+            <input type="hidden" name="_subject" value="Nuevo mensaje desde yeisoneditor.github.io" />
+            <input type="hidden" name="_template" value="table" />
+            <input type="hidden" name="_captcha" value="false" />
+            <input type="hidden" name="_next" value="https://yeisoneditor.github.io/?enviado=1#contacto" />
             <!-- Trampa anti-spam: invisible para personas, los bots la rellenan -->
             <div style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden;" aria-hidden="true">
               <label for="contact-honey">No completar</label>
@@ -730,16 +735,16 @@
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
               <div>
                 <label for="sender-name" class="block text-xs font-medium text-slate-400 mb-1">Nombre / Institución</label>
-                <input type="text" id="sender-name" required placeholder="Ej. Editorial / Colegio" class="w-full px-3.5 py-2.5 rounded-lg bg-navy-950 border border-slate-700 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-cyanmath-500" />
+                <input type="text" id="sender-name" name="Nombre" required placeholder="Ej. Editorial / Colegio" class="w-full px-3.5 py-2.5 rounded-lg bg-navy-950 border border-slate-700 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-cyanmath-500" />
               </div>
               <div>
                 <label for="sender-email" class="block text-xs font-medium text-slate-400 mb-1">Correo electrónico</label>
-                <input type="email" id="sender-email" required placeholder="nombre@dominio.com" class="w-full px-3.5 py-2.5 rounded-lg bg-navy-950 border border-slate-700 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-cyanmath-500" />
+                <input type="email" id="sender-email" name="Correo" required placeholder="nombre@dominio.com" class="w-full px-3.5 py-2.5 rounded-lg bg-navy-950 border border-slate-700 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-cyanmath-500" />
               </div>
             </div>
             <div>
               <label for="sender-subject" class="block text-xs font-medium text-slate-400 mb-1">Asunto</label>
-              <select id="sender-subject" class="w-full px-3.5 py-2.5 rounded-lg bg-navy-950 border border-slate-700 text-sm text-white focus:outline-none focus:border-cyanmath-500">
+              <select id="sender-subject" name="Asunto" class="w-full px-3.5 py-2.5 rounded-lg bg-navy-950 border border-slate-700 text-sm text-white focus:outline-none focus:border-cyanmath-500">
                 <option value="Cotización / Catálogo Colecciones Bigvee">Catálogo de colecciones (Razonarte / Contextos)</option>
                 <option value="Autoría o Edición Académica">Autoría o revisión editorial en matemáticas</option>
                 <option value="Formación en LaTeX / TikZ / GeoGebra">Capacitación en LaTeX, TikZ o GeoGebra</option>
@@ -748,13 +753,15 @@
             </div>
             <div>
               <label for="sender-msg" class="block text-xs font-medium text-slate-400 mb-1">Mensaje</label>
-              <textarea id="sender-msg" rows="3" required placeholder="Describe brevemente tu requerimiento editorial o académico..." class="w-full px-3.5 py-2 rounded-lg bg-navy-950 border border-slate-700 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-cyanmath-500"></textarea>
+              <textarea id="sender-msg" name="Mensaje" rows="3" required placeholder="Describe brevemente tu requerimiento editorial o académico..." class="w-full px-3.5 py-2 rounded-lg bg-navy-950 border border-slate-700 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-cyanmath-500"></textarea>
             </div>
             <button type="submit" id="contact-submit" class="w-full py-2.5 px-4 rounded-xl bg-gold-500 hover:bg-gold-400 text-navy-950 font-semibold text-sm transition cursor-pointer disabled:opacity-60 disabled:cursor-wait">
               Enviar mensaje
             </button>
             <p class="text-[11px] leading-relaxed text-slate-500">
-              El mensaje llega directo a mi correo. Te responderé a la dirección que indiques.
+              El mensaje llega directo a mi correo y te responderé a la dirección que indiques.
+              Si el formulario falla, escribime a
+              <a href="mailto:yeison.pizarro.editor@gmail.com" class="text-gold-400 hover:text-gold-500 underline">yeison.pizarro.editor@gmail.com</a>.
             </p>
           </form>
         </div>
@@ -945,65 +952,14 @@
       showToast('Correo copiado: ' + email);
     }
 
-    // Envío real del formulario de contacto (FormSubmit AJAX)
-    const CONTACT_ENDPOINT = 'https://formsubmit.co/ajax/yeison.pizarro.editor@gmail.com';
-
-    async function handleContactSubmit(e) {
-      e.preventDefault();
-      const btn = document.getElementById('contact-submit');
-      const name = document.getElementById('sender-name').value.trim();
-      const email = document.getElementById('sender-email').value.trim();
-      const subject = document.getElementById('sender-subject').value;
-      const msg = document.getElementById('sender-msg').value.trim();
-      const honey = document.getElementById('contact-honey').value;
-
-      // Bot detectado: fingimos éxito y no enviamos nada.
-      if (honey) return;
-
-      const originalLabel = btn.textContent;
-      btn.disabled = true;
-      btn.textContent = 'Enviando…';
-
-      // Cuerpo form-encoded: evita el preflight OPTIONS (que FormSubmit no responde bien).
-      const payload = new URLSearchParams({
-        Nombre: name,
-        Correo: email,
-        Asunto: subject,
-        Mensaje: msg,
-        _subject: `[Web] ${subject} — ${name}`,
-        _replyto: email,
-        _template: 'table',
-        _captcha: 'false'
-      });
-
-      const controller = new AbortController();
-      const timeout = setTimeout(() => controller.abort(), 15000);
-
-      try {
-        const res = await fetch(CONTACT_ENDPOINT, {
-          method: 'POST',
-          headers: { 'Accept': 'application/json' },
-          body: payload,
-          signal: controller.signal
-        });
-
-        const data = await res.json().catch(() => ({}));
-        if (!res.ok || String(data.success) === 'false') {
-          throw new Error(data.message || ('HTTP ' + res.status));
-        }
-
+    // Confirmación al volver del envío nativo del formulario (FormSubmit)
+    if (new URLSearchParams(window.location.search).get('enviado') === '1') {
+      window.addEventListener('load', () => {
         showToast('Mensaje enviado. Gracias por escribir, te responderé pronto.');
-        document.getElementById('contact-form').reset();
-      } catch (err) {
-        // Respaldo: si el envío falla, abrimos el cliente de correo del visitante.
-        const body = encodeURIComponent(`Hola Yeison,\n\nSoy ${name} (${email}).\n\n${msg}\n\nSaludos cordiales.`);
-        window.location.href = `mailto:yeison.pizarro.editor@gmail.com?subject=${encodeURIComponent(subject)}&body=${body}`;
-        showToast('No se pudo enviar automáticamente. Abriendo tu correo como respaldo…');
-      } finally {
-        clearTimeout(timeout);
-        btn.disabled = false;
-        btn.textContent = originalLabel;
-      }
+        if (window.history.replaceState) {
+          window.history.replaceState({}, '', window.location.pathname + '#contacto');
+        }
+      });
     }
 
     function showToast(message) {
