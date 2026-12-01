@@ -964,20 +964,27 @@
       btn.disabled = true;
       btn.textContent = 'Enviando…';
 
+      // Cuerpo form-encoded: evita el preflight OPTIONS (que FormSubmit no responde bien).
+      const payload = new URLSearchParams({
+        Nombre: name,
+        Correo: email,
+        Asunto: subject,
+        Mensaje: msg,
+        _subject: `[Web] ${subject} — ${name}`,
+        _replyto: email,
+        _template: 'table',
+        _captcha: 'false'
+      });
+
+      const controller = new AbortController();
+      const timeout = setTimeout(() => controller.abort(), 15000);
+
       try {
         const res = await fetch(CONTACT_ENDPOINT, {
           method: 'POST',
-          headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-          body: JSON.stringify({
-            Nombre: name,
-            Correo: email,
-            Asunto: subject,
-            Mensaje: msg,
-            _subject: `[Web] ${subject} — ${name}`,
-            _replyto: email,
-            _template: 'table',
-            _captcha: 'false'
-          })
+          headers: { 'Accept': 'application/json' },
+          body: payload,
+          signal: controller.signal
         });
 
         const data = await res.json().catch(() => ({}));
@@ -993,6 +1000,7 @@
         window.location.href = `mailto:yeison.pizarro.editor@gmail.com?subject=${encodeURIComponent(subject)}&body=${body}`;
         showToast('No se pudo enviar automáticamente. Abriendo tu correo como respaldo…');
       } finally {
+        clearTimeout(timeout);
         btn.disabled = false;
         btn.textContent = originalLabel;
       }
