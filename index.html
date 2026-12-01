@@ -1,0 +1,966 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yeison Fabian Pizarro Morales | Autor, Editor Académico y Matemático</title>
+  <meta name="description" content="Portafolio editorial y hoja de vida de Yeison Fabian Pizarro Morales. Autor de las colecciones Razonarte y Contextos Matemáticos, especialista en LaTeX, TikZ, GeoGebra y educación matemática." />
+
+  <!-- Google Fonts: Playfair Display (Editorial Serif), Inter (UI Sans), JetBrains Mono (LaTeX/Code) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            serif: ['Playfair Display', 'Georgia', 'serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+          colors: {
+            navy: {
+              950: '#081226',
+              900: '#0f1f3d',
+              800: '#172e59',
+              700: '#21407a',
+            },
+            ivory: {
+              50: '#fcfbf8',
+              100: '#f6f4ee',
+              200: '#ebe6d9',
+            },
+            gold: {
+              400: '#d4af37',
+              500: '#b89225',
+              600: '#967418',
+            },
+            cyanmath: {
+              500: '#0891b2',
+              600: '#0e7490',
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* Patrón matemático sutil de fondo */
+    .math-grid-bg {
+      background-image: 
+        radial-gradient(rgba(15, 31, 61, 0.08) 1px, transparent 1px),
+        linear-gradient(to right, rgba(15, 31, 61, 0.03) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(15, 31, 61, 0.03) 1px, transparent 1px);
+      background-size: 24px 24px, 96px 96px, 96px 96px;
+    }
+
+    /* Estilos de impresión optimizados para exportar CV limpio a PDF */
+    @media print {
+      .no-print {
+        display: none !important;
+      }
+      body {
+        background: #ffffff !important;
+        color: #0f172a !important;
+        font-size: 11pt;
+      }
+      header, section {
+        padding-top: 1.25rem !important;
+        padding-bottom: 1.25rem !important;
+        break-inside: avoid;
+      }
+      .shadow-sm, .shadow-md, .shadow-lg, .shadow-xl {
+        box-shadow: none !important;
+      }
+      .border {
+        border-color: #cbd5e1 !important;
+      }
+      a[href^="http"]::after {
+        content: " (" attr(href) ")";
+        font-size: 9pt;
+        color: #475569;
+      }
+    }
+  </style>
+</head>
+<body class="bg-ivory-50 text-slate-800 antialiased selection:bg-navy-800 selection:text-white">
+
+  <!-- Barra de navegación superior fija -->
+  <nav class="sticky top-0 z-40 bg-ivory-50/90 backdrop-blur-md border-b border-slate-200/80 no-print">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-16">
+        <!-- Marca / Monograma -->
+        <a href="#perfil" class="flex items-center gap-3 group">
+          <div class="w-9 h-9 rounded-lg bg-navy-900 text-ivory-50 flex items-center justify-center font-serif font-bold text-lg shadow-sm group-hover:bg-navy-800 transition">
+            YP
+          </div>
+          <div class="hidden sm:block">
+            <span class="font-serif font-bold text-navy-900 text-base tracking-tight block leading-none">Yeison F. Pizarro</span>
+            <span class="font-mono text-[11px] text-slate-500">Matemáticas &amp; Edición \LaTeX</span>
+          </div>
+        </a>
+
+        <!-- Enlaces de escritorio -->
+        <div class="hidden md:flex items-center space-x-7 text-sm font-medium text-slate-600">
+          <a href="#perfil" class="hover:text-navy-900 transition">Perfil</a>
+          <a href="#portafolio" class="hover:text-navy-900 transition">Producción Editorial</a>
+          <a href="#trayectoria" class="hover:text-navy-900 transition">Trayectoria</a>
+          <a href="#habilidades" class="hover:text-navy-900 transition">Ecosistema Técnico</a>
+          <a href="#contacto" class="hover:text-navy-900 transition">Contacto</a>
+        </div>
+
+        <!-- Botón de impresión / PDF y menú móvil -->
+        <div class="flex items-center gap-2">
+          <button onclick="window.print()" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-lg bg-navy-900 hover:bg-navy-800 text-white text-xs sm:text-sm font-medium shadow-sm transition cursor-pointer" title="Guardar como PDF o imprimir hoja de vida">
+            <svg class="w-4 h-4 text-gold-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z" />
+            </svg>
+            <span>Imprimir / PDF</span>
+          </button>
+
+          <button id="mobile-menu-btn" class="md:hidden p-2 rounded-lg text-slate-600 hover:bg-slate-200/60 focus:outline-none" aria-label="Abrir menú">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Menú desplegable móvil -->
+    <div id="mobile-menu" class="hidden md:hidden border-t border-slate-200 bg-ivory-50 px-4 pt-2 pb-4 space-y-1">
+      <a href="#perfil" class="block px-3 py-2 rounded-md text-base font-medium text-slate-700 hover:bg-slate-200/50">Perfil</a>
+      <a href="#portafolio" class="block px-3 py-2 rounded-md text-base font-medium text-slate-700 hover:bg-slate-200/50">Producción Editorial</a>
+      <a href="#trayectoria" class="block px-3 py-2 rounded-md text-base font-medium text-slate-700 hover:bg-slate-200/50">Trayectoria</a>
+      <a href="#habilidades" class="block px-3 py-2 rounded-md text-base font-medium text-slate-700 hover:bg-slate-200/50">Ecosistema Técnico</a>
+      <a href="#contacto" class="block px-3 py-2 rounded-md text-base font-medium text-slate-700 hover:bg-slate-200/50">Contacto</a>
+    </div>
+  </nav>
+
+  <!-- 1. HERO / ENCABEZADO EJECUTIVO -->
+  <header id="perfil" class="relative overflow-hidden math-grid-bg border-b border-slate-200/80 pt-12 pb-16 sm:pt-20 sm:pb-24">
+    <!-- Marca de agua decorativa en código LaTeX / TikZ -->
+    <div class="pointer-events-none select-none absolute -right-10 top-6 opacity-[0.045] font-mono text-xs sm:text-sm text-navy-950 leading-relaxed hidden lg:block no-print" aria-hidden="true">
+      <pre>\begin{tikzpicture}[scale=1.2]
+  \tkzDefPoints{0/0/A, 4/0/B, 1.5/3/C}
+  \tkzDrawPolygon[thick,fill=navy!10](A,B,C)
+  \tkzDefCircle[circum](A,B,C)\tkzGetPoint{O}
+  \tkzDrawCircle[dashed](O,A)
+  \node at (2,-0.6) {$\forall x \in \mathbb{N},\; a^2 + b^2 = c^2$};
+\end{tikzpicture}
+\documentclass[12pt,twoside]{book}
+\usepackage{amsmath,amssymb,tikz,tkz-euclide}</pre>
+    </div>
+
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <!-- Columna izquierda: Presentación -->
+        <div class="lg:col-span-8 space-y-6">
+          <div class="inline-flex flex-wrap items-center gap-2 px-3 py-1.5 rounded-full bg-navy-900/5 border border-navy-900/15 text-navy-900 text-xs font-mono">
+            <span class="w-2 h-2 rounded-full bg-cyanmath-500"></span>
+            <span>Chía, Cundinamarca, Colombia</span>
+            <span class="text-slate-400">•</span>
+            <span>Disponible para proyectos editoriales y académicos</span>
+          </div>
+
+          <div>
+            <h1 class="font-serif text-3xl sm:text-5xl font-bold text-navy-950 tracking-tight leading-tight">
+              Yeison Fabian Pizarro Morales
+            </h1>
+            <p class="mt-3 text-lg sm:text-xl font-medium text-navy-800 flex flex-wrap items-center gap-x-2 gap-y-1">
+              <span>Profesional en Matemáticas</span>
+              <span class="text-gold-500 font-bold">|</span>
+              <span>Autor y Editor Académico</span>
+              <span class="text-gold-500 font-bold">|</span>
+              <span class="font-mono text-base sm:text-lg text-cyanmath-600 bg-cyanmath-500/10 px-2 py-0.5 rounded">Especialista en LaTeX &amp; TikZ</span>
+            </p>
+          </div>
+
+          <p class="text-base sm:text-lg text-slate-600 leading-relaxed max-w-3xl">
+            Docente de matemáticas con <strong class="text-slate-900 font-semibold">más de 20 años de experiencia</strong> en educación básica secundaria y media, autor de colecciones escolares completas, director editorial y especialista en composición tipográfica científica con software libre. Creador de ecosistemas didácticos que integran rigor matemático, ilustración vectorial de precisión y pensamiento crítico frente a la inteligencia artificial.
+          </p>
+
+          <!-- Botones de acción principales -->
+          <div class="flex flex-wrap items-center gap-3 pt-2 no-print">
+            <a href="#portafolio" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-navy-900 hover:bg-navy-800 text-white font-medium text-sm shadow-md shadow-navy-900/10 transition">
+              <span>Explorar Producción Editorial</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+              </svg>
+            </a>
+
+            <a href="https://www.bigvee.com.co" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-white hover:bg-ivory-100 text-navy-900 border border-slate-300 font-medium text-sm shadow-sm transition">
+              <svg class="w-4 h-4 text-cyanmath-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9" />
+              </svg>
+              <span>Proyecto BigVee (www.bigvee.com.co)</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Columna derecha: Tarjetas métricas ejecutivas -->
+        <div class="lg:col-span-4 grid grid-cols-1 sm:grid-cols-3 lg:grid-cols-1 gap-4">
+          <div class="bg-white rounded-2xl p-5 border border-slate-200/90 shadow-sm flex items-start gap-4">
+            <div class="w-11 h-11 rounded-xl bg-navy-900/5 text-navy-900 flex items-center justify-center shrink-0 font-serif font-bold text-xl">
+              +20
+            </div>
+            <div>
+              <h2 class="font-semibold text-navy-950 text-sm sm:text-base">Años de Experiencia</h2>
+              <p class="text-xs sm:text-sm text-slate-500 mt-0.5">Docencia en matemáticas escolares y diseño curricular.</p>
+            </div>
+          </div>
+
+          <div class="bg-white rounded-2xl p-5 border border-slate-200/90 shadow-sm flex items-start gap-4">
+            <div class="w-11 h-11 rounded-xl bg-gold-500/10 text-gold-600 flex items-center justify-center shrink-0 font-serif font-bold text-xl">
+              12+
+            </div>
+            <div>
+              <h2 class="font-semibold text-navy-950 text-sm sm:text-base">Tomos Publicados</h2>
+              <p class="text-xs sm:text-sm text-slate-500 mt-0.5">2 colecciones completas de 6.º a 11.º grado en Editorial Bigvee.</p>
+            </div>
+          </div>
+
+          <div class="bg-white rounded-2xl p-5 border border-slate-200/90 shadow-sm flex items-start gap-4">
+            <div class="w-11 h-11 rounded-xl bg-cyanmath-500/10 text-cyanmath-600 flex items-center justify-center shrink-0 font-mono font-bold text-sm">
+              \TeX
+            </div>
+            <div>
+              <h2 class="font-semibold text-navy-950 text-sm sm:text-base">Autoedición Científica</h2>
+              <p class="text-xs sm:text-sm text-slate-500 mt-0.5">Experto en LaTeX, TikZ-Euclide, GeoGebra, Maxima e Inkscape.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- 2. PORTAFOLIO DE PRODUCCIÓN EDITORIAL Y AUTORÍA -->
+  <section id="portafolio" class="py-16 sm:py-24 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+      <div>
+        <span class="font-mono text-xs uppercase tracking-widest text-cyanmath-600 font-semibold">Obra Publicada &amp; Desarrollo Curricular</span>
+        <h2 class="font-serif text-2xl sm:text-4xl font-bold text-navy-950 mt-1">Producción Editorial y Autoría</h2>
+        <p class="text-slate-600 mt-2 max-w-2xl text-sm sm:text-base">
+          Colecciones escolares integrales, proyectos educativos de largo aliento y obras técnicas desarrolladas bajo estándares de alta precisión tipográfica y pedagógica.
+        </p>
+      </div>
+
+      <!-- Filtros interactivos -->
+      <div class="flex flex-wrap gap-2 no-print" role="group" aria-label="Filtrar obras">
+        <button onclick="filterWorks('all', this)" class="filter-btn active px-3.5 py-2 rounded-lg text-xs font-medium bg-navy-900 text-white transition cursor-pointer">
+          Todas las obras
+        </button>
+        <button onclick="filterWorks('colecciones', this)" class="filter-btn px-3.5 py-2 rounded-lg text-xs font-medium bg-white text-slate-700 border border-slate-200 hover:bg-slate-100 transition cursor-pointer">
+          Colecciones (6.º–11.º)
+        </button>
+        <button onclick="filterWorks('tecnica', this)" class="filter-btn px-3.5 py-2 rounded-lg text-xs font-medium bg-white text-slate-700 border border-slate-200 hover:bg-slate-100 transition cursor-pointer">
+          Edición Técnica &amp; Proyectos
+        </button>
+      </div>
+    </div>
+
+    <!-- Cuadrícula de Obras -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8" id="works-grid">
+      
+      <!-- Obra 1: Colección Razonarte -->
+      <article data-category="colecciones" class="work-card bg-white rounded-2xl border border-slate-200/90 shadow-sm hover:shadow-md transition overflow-hidden flex flex-col">
+        <div class="bg-gradient-to-r from-navy-950 to-navy-800 p-6 text-white relative">
+          <div class="flex justify-between items-start gap-4">
+            <span class="inline-block px-2.5 py-1 rounded bg-gold-500/20 text-gold-400 border border-gold-400/30 font-mono text-xs">
+              6 Tomos • Grados 6.º a 11.º
+            </span>
+            <span class="font-mono text-xs text-slate-300">2026 • Editorial Bigvee</span>
+          </div>
+          <h3 class="font-serif text-xl sm:text-2xl font-bold mt-3 leading-snug">
+            Colección Razonarte: Aprende, razona y crea
+          </h3>
+          <p class="text-slate-300 text-xs sm:text-sm mt-1 italic">
+            El arte de pensar en matemáticas
+          </p>
+        </div>
+
+        <div class="p-6 flex-1 flex flex-col justify-between space-y-5">
+          <div class="space-y-3">
+            <div class="text-xs font-semibold uppercase tracking-wider text-navy-800 bg-navy-900/5 px-3 py-1.5 rounded-lg inline-block">
+              Rol: Autor principal y director editorial general
+            </div>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Serie completa de textos escolares para educación básica secundaria y media estructurada por unidades temáticas y fichas de trabajo progresivo. Integra aritmética, álgebra, geometría, trigonometría, cálculo y estadística junto con secciones especializadas de razonamiento abstracto y matemáticas recreativas.
+            </p>
+            <div class="flex flex-wrap gap-1.5 pt-1">
+              <span class="px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-700 text-xs">44 Fichas por tomo</span>
+              <span class="px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-700 text-xs">Pensamiento lógico</span>
+              <span class="px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-700 text-xs">Solucionario completo</span>
+            </div>
+          </div>
+
+          <div class="pt-3 border-t border-slate-100 flex items-center justify-between no-print">
+            <span class="font-mono text-xs text-slate-400">Chía, Colombia</span>
+            <button onclick="openModal('razonarte')" class="inline-flex items-center gap-1.5 text-sm font-semibold text-navy-900 hover:text-cyanmath-600 transition cursor-pointer">
+              <span>Ver ficha técnica</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Obra 2: Colección Contextos Matemáticos -->
+      <article data-category="colecciones" class="work-card bg-white rounded-2xl border border-slate-200/90 shadow-sm hover:shadow-md transition overflow-hidden flex flex-col">
+        <div class="bg-gradient-to-r from-navy-900 to-cyanmath-600 p-6 text-white relative">
+          <div class="flex justify-between items-start gap-4">
+            <span class="inline-block px-2.5 py-1 rounded bg-white/15 text-white border border-white/25 font-mono text-xs">
+              6 Tomos • Grados 6.º a 11.º
+            </span>
+            <span class="font-mono text-xs text-cyan-100">2026 • Editorial Bigvee</span>
+          </div>
+          <h3 class="font-serif text-xl sm:text-2xl font-bold mt-3 leading-snug">
+            Colección Contextos Matemáticos
+          </h3>
+          <p class="text-cyan-100 text-xs sm:text-sm mt-1 italic">
+            Matemáticas aplicadas, competencias y pensamiento crítico con IA
+          </p>
+        </div>
+
+        <div class="p-6 flex-1 flex flex-col justify-between space-y-5">
+          <div class="space-y-3">
+            <div class="text-xs font-semibold uppercase tracking-wider text-cyanmath-600 bg-cyanmath-500/10 px-3 py-1.5 rounded-lg inline-block">
+              Rol: Autor único, autoeditor (LaTeX/TikZ) y diseñador de portada
+            </div>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Propuesta pedagógica centrada en la resolución de problemas cotidianos y el desarrollo gradual de <strong>7 niveles de habilidades</strong> (comunicación, representación, planteamiento, razonamiento, modelación, argumentación y resolución). Incorpora pruebas tipo Saber y el eje transversal <em>«Pon a prueba la IA»</em>.
+            </p>
+            <div class="flex flex-wrap gap-1.5 pt-1">
+              <span class="px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-700 text-xs">7 Niveles de habilidades</span>
+              <span class="px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-700 text-xs">Ética y validación de IA</span>
+              <span class="px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-700 text-xs">Pruebas tipo Saber</span>
+            </div>
+          </div>
+
+          <div class="pt-3 border-t border-slate-100 flex items-center justify-between no-print">
+            <span class="font-mono text-xs text-slate-400">Autoedición integral</span>
+            <button onclick="openModal('contextos')" class="inline-flex items-center gap-1.5 text-sm font-semibold text-navy-900 hover:text-cyanmath-600 transition cursor-pointer">
+              <span>Ver ficha técnica</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Obra 3: Matemáticas para Formar Ciudadanos -->
+      <article data-category="tecnica" class="work-card bg-white rounded-2xl border border-slate-200/90 shadow-sm hover:shadow-md transition p-6 flex flex-col justify-between space-y-5">
+        <div class="space-y-3">
+          <div class="flex items-center justify-between gap-2">
+            <span class="px-2.5 py-1 rounded bg-ivory-200 text-navy-900 font-mono text-xs font-medium">
+              Proyecto Educativo • 2006–2018
+            </span>
+            <span class="text-xs text-slate-400 font-mono">12 años de trayectoria</span>
+          </div>
+          <h3 class="font-serif text-xl font-bold text-navy-950">
+            Matemáticas para Formar Ciudadanos
+          </h3>
+          <p class="text-xs font-semibold text-slate-500 uppercase tracking-wider">
+            Rol: Autor y desarrollador pedagógico
+          </p>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Iniciativa pedagógica de largo alcance orientada a vincular la enseñanza de las matemáticas escolares con la formación ciudadana, la toma de decisiones informadas y la lectura crítica de datos en contextos reales.
+          </p>
+        </div>
+
+        <div class="pt-3 border-t border-slate-100 flex items-center justify-between no-print">
+          <span class="font-mono text-xs text-slate-500">Innovación curricular</span>
+          <button onclick="openModal('ciudadanos')" class="inline-flex items-center gap-1.5 text-sm font-semibold text-navy-900 hover:text-cyanmath-600 transition cursor-pointer">
+            <span>Detalles del proyecto</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+            </svg>
+          </button>
+        </div>
+      </article>
+
+      <!-- Obra 4: Documentación Técnica y Libros Ilustrados -->
+      <article data-category="tecnica" class="work-card bg-white rounded-2xl border border-slate-200/90 shadow-sm hover:shadow-md transition p-6 flex flex-col justify-between space-y-5">
+        <div class="space-y-3">
+          <div class="flex items-center justify-between gap-2">
+            <span class="px-2.5 py-1 rounded bg-navy-900/5 text-navy-900 font-mono text-xs font-medium">
+              Manuales Técnicos &amp; Obras Ilustradas
+            </span>
+            <span class="text-xs text-slate-400 font-mono">LaTeX / TikZ-Euclide</span>
+          </div>
+          <h3 class="font-serif text-xl font-bold text-navy-950">
+            Curso Completo de TikZ-Euclide y Edición Ilustrada
+          </h3>
+          <p class="text-xs font-semibold text-slate-500 uppercase tracking-wider">
+            Rol: Autor técnico, ilustrador vectorial y maquetador
+          </p>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Producción de documentación especializada en geometría euclidiana programada con el paquete <code class="font-mono text-xs bg-slate-100 px-1.5 py-0.5 rounded">tkz-euclide</code> para autores y editores científicos, junto con obras narrativas e ilustradas de autoría propia maquetadas íntegramente en LaTeX.
+          </p>
+        </div>
+
+        <div class="pt-3 border-t border-slate-100 flex items-center justify-between no-print">
+          <span class="font-mono text-xs text-slate-500">Gráficos vectoriales &amp; Código</span>
+          <button onclick="openModal('tikz')" class="inline-flex items-center gap-1.5 text-sm font-semibold text-navy-900 hover:text-cyanmath-600 transition cursor-pointer">
+            <span>Ver especificaciones</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+            </svg>
+          </button>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- 3. EXPERIENCIA PROFESIONAL Y FORMACIÓN ACADÉMICA -->
+  <section id="trayectoria" class="py-16 sm:py-24 bg-white border-y border-slate-200/80">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="mb-12">
+        <span class="font-mono text-xs uppercase tracking-widest text-cyanmath-600 font-semibold">Perfil Profesional</span>
+        <h2 class="font-serif text-2xl sm:text-4xl font-bold text-navy-950 mt-1">Experiencia y Formación Académica</h2>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+        <!-- Columna Experiencia (7 cols) -->
+        <div class="lg:col-span-7 space-y-8">
+          <h3 class="font-serif text-xl font-bold text-navy-900 flex items-center gap-2 border-b border-slate-200 pb-3">
+            <svg class="w-5 h-5 text-gold-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+            </svg>
+            <span>Trayectoria Profesional</span>
+          </h3>
+
+          <div class="relative pl-6 border-l-2 border-navy-900/20 space-y-8">
+            <!-- Rol 1 -->
+            <div class="relative">
+              <span class="absolute -left-[31px] top-1 w-3.5 h-3.5 rounded-full bg-navy-900 ring-4 ring-white"></span>
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <h4 class="font-bold text-navy-950 text-base sm:text-lg">Autor, Director Editorial y Fundador de BigVee</h4>
+                <span class="font-mono text-xs px-2.5 py-0.5 rounded bg-navy-900/5 text-navy-900">Editorial Bigvee • Actualidad</span>
+              </div>
+              <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+                Dirección editorial general, autoría integral, diseño de portadas y autoedición técnica en LaTeX/TikZ de las series escolares <em>Razonarte</em> (6 tomos) y <em>Contextos Matemáticos</em> (6 tomos). Desarrollo de la plataforma web educativa <strong>www.bigvee.com.co</strong> enfocada en la enseñanza de las ciencias mediada por inteligencia artificial.
+              </p>
+            </div>
+
+            <!-- Rol 2 -->
+            <div class="relative">
+              <span class="absolute -left-[31px] top-1 w-3.5 h-3.5 rounded-full bg-cyanmath-500 ring-4 ring-white"></span>
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <h4 class="font-bold text-navy-950 text-base sm:text-lg">Editor Académico y Colaborador Editorial</h4>
+                <span class="font-mono text-xs px-2.5 py-0.5 rounded bg-slate-100 text-slate-700">Editoriales Nacionales e Internacionales</span>
+              </div>
+              <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+                Edición científica, revisión técnica de contenidos matemáticos, creación de bancos de preguntas tipo Saber y producción de gráficas vectoriales de alta precisión para reconocidas casas editoriales del sector educativo en Colombia y Latinoamérica.
+              </p>
+            </div>
+
+            <!-- Rol 3 -->
+            <div class="relative">
+              <span class="absolute -left-[31px] top-1 w-3.5 h-3.5 rounded-full bg-gold-500 ring-4 ring-white"></span>
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <h4 class="font-bold text-navy-950 text-base sm:text-lg">Docente de Matemáticas (Básica Secundaria y Media)</h4>
+                <span class="font-mono text-xs px-2.5 py-0.5 rounded bg-slate-100 text-slate-700">+20 Años de Experiencia</span>
+              </div>
+              <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+                Enseñanza de aritmética, teoría de números, álgebra, geometría euclidiana y analítica, trigonometría, cálculo diferencial e integral, estadística y lógica formal. Diseño de secuencias didácticas adaptadas a ritmos heterogéneos de aprendizaje.
+              </p>
+            </div>
+
+            <!-- Rol 4 -->
+            <div class="relative">
+              <span class="absolute -left-[31px] top-1 w-3.5 h-3.5 rounded-full bg-slate-400 ring-4 ring-white"></span>
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <h4 class="font-bold text-navy-950 text-base sm:text-lg">Administrador Institucional de Plataformas Educativas</h4>
+                <span class="font-mono text-xs px-2.5 py-0.5 rounded bg-slate-100 text-slate-700">Gestión Académica (Órbita / Liceo Moderno)</span>
+              </div>
+              <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+                Administración de ecosistemas digitales escolares, gestión de bases de datos académicas, parametrización de sistemas de evaluación institucional y soporte tecnológico docente.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Columna Formación Académica y Enfoque (5 cols) -->
+        <div class="lg:col-span-5 space-y-8">
+          <h3 class="font-serif text-xl font-bold text-navy-900 flex items-center gap-2 border-b border-slate-200 pb-3">
+            <svg class="w-5 h-5 text-cyanmath-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path d="M12 14l9-5-9-5-9 5 9 5z" />
+              <path d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z" />
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 14l9-5-9-5-9 5 9 5zm0 0l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14zm-4 6v-7.5l4-2.222" />
+            </svg>
+            <span>Formación Académica</span>
+          </h3>
+
+          <div class="space-y-4">
+            <div class="bg-ivory-50 rounded-xl p-5 border border-slate-200/80">
+              <span class="font-mono text-xs text-navy-800 font-semibold">Formación Base</span>
+              <h4 class="font-bold text-navy-950 text-base mt-1">Profesional en Matemáticas y Pedagogía</h4>
+              <p class="text-sm text-slate-600 mt-1">
+                Sólida fundamentación en matemática pura, didáctica de las ciencias exactas, diseño curricular y evaluación por competencias.
+              </p>
+            </div>
+
+            <div class="bg-ivory-50 rounded-xl p-5 border border-slate-200/80">
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-mono text-xs text-cyanmath-600 font-semibold">En curso</span>
+                <span class="font-mono text-[11px] bg-cyanmath-500/10 text-cyanmath-600 px-2 py-0.5 rounded">Tecnología &amp; Software</span>
+              </div>
+              <h4 class="font-bold text-navy-950 text-base mt-1">Ingeniería de Sistemas</h4>
+              <p class="text-xs font-medium text-slate-500 mt-0.5">Corporación Unificada Nacional de Educación Superior (CUN)</p>
+              <p class="text-sm text-slate-600 mt-2">
+                Integración de arquitectura de software, automatización editorial, desarrollo web educativo y aplicaciones de inteligencia artificial en la enseñanza matemática.
+              </p>
+            </div>
+
+            <div class="bg-navy-950 text-ivory-50 rounded-xl p-5 shadow-sm">
+              <h4 class="font-serif font-bold text-base text-gold-400">Propuesta de Valor Editorial</h4>
+              <p class="text-xs sm:text-sm text-slate-300 mt-2 leading-relaxed">
+                Un perfil híbrido poco común en la industria editorial: capacidad de <strong class="text-white">concebir la obra pedagógica desde el aula</strong>, redactarla con rigor matemático, programar todas sus ilustraciones vectoriales en TikZ/GeoGebra y entregar el arte final listo para imprenta en LaTeX.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. ECOSISTEMA TÉCNICO Y HERRAMIENTAS -->
+  <section id="habilidades" class="py-16 sm:py-24 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="mb-12">
+      <span class="font-mono text-xs uppercase tracking-widest text-cyanmath-600 font-semibold">Stack Tecnológico &amp; Software Libre</span>
+      <h2 class="font-serif text-2xl sm:text-4xl font-bold text-navy-950 mt-1">Ecosistema Técnico y Editorial</h2>
+      <p class="text-slate-600 mt-2 max-w-2xl text-sm sm:text-base">
+        Dominio avanzado de herramientas de código abierto para la composición tipográfica científica, el modelado geométrico-algebraico y la producción editorial moderna.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+      <!-- Categoría 1 -->
+      <div class="bg-white rounded-2xl p-6 border border-slate-200/90 shadow-sm space-y-4">
+        <div class="w-10 h-10 rounded-xl bg-navy-900 text-ivory-50 flex items-center justify-center font-mono font-bold text-sm">
+          \LaTeX
+        </div>
+        <h3 class="font-bold text-navy-950 text-base">Composición y Gráficos Vectoriales</h3>
+        <ul class="space-y-2.5 text-sm text-slate-600">
+          <li class="flex items-center justify-between">
+            <span class="font-medium text-slate-800">LaTeX / TeXstudio</span>
+            <span class="font-mono text-xs text-cyanmath-600">Experto</span>
+          </li>
+          <li class="flex items-center justify-between">
+            <span class="font-medium text-slate-800">TikZ &amp; pgfplots</span>
+            <span class="font-mono text-xs text-cyanmath-600">Experto</span>
+          </li>
+          <li class="flex items-center justify-between">
+            <span class="font-medium text-slate-800">TikZ-Euclide</span>
+            <span class="font-mono text-xs text-cyanmath-600">Experto</span>
+          </li>
+          <li class="flex items-center justify-between">
+            <span class="font-medium text-slate-800">Overleaf / Inkscape / Dia</span>
+            <span class="font-mono text-xs text-slate-500">Avanzado</span>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Categoría 2 -->
+      <div class="bg-white rounded-2xl p-6 border border-slate-200/90 shadow-sm space-y-4">
+        <div class="w-10 h-10 rounded-xl bg-cyanmath-600 text-white flex items-center justify-center font-serif font-bold text-lg">
+          &Sigma;
+        </div>
+        <h3 class="font-bold text-navy-950 text-base">Software Matemático y CAS</h3>
+        <ul class="space-y-2.5 text-sm text-slate-600">
+          <li class="flex items-center justify-between">
+            <span class="font-medium text-slate-800">GeoGebra</span>
+            <span class="font-mono text-xs text-cyanmath-600">Experto</span>
+          </li>
+          <li class="flex items-center justify-between">
+            <span class="font-medium text-slate-800">Maxima (Álgebra simbólica)</span>
+            <span class="font-mono text-xs text-cyanmath-600">Avanzado</span>
+          </li>
+          <li class="flex items-center justify-between">
+            <span class="font-medium text-slate-800">Modelación geométrica</span>
+            <span class="font-mono text-xs text-slate-500">2D / 3D</span>
+          </li>
+          <li class="flex items-center justify-between">
+            <span class="font-medium text-slate-800">Exportación TikZ/PSTricks</span>
+            <span class="font-mono text-xs text-slate-500">Flujo directo</span>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Categoría 3 -->
+      <div class="bg-white rounded-2xl p-6 border border-slate-200/90 shadow-sm space-y-4">
+        <div class="w-10 h-10 rounded-xl bg-gold-500 text-white flex items-center justify-center">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+          </svg>
+        </div>
+        <h3 class="font-bold text-navy-950 text-base">Competencias Editoriales</h3>
+        <ul class="space-y-2.5 text-sm text-slate-600">
+          <li class="flex items-start gap-2">
+            <span class="text-gold-600 font-bold">•</span>
+            <span>Autoedición integral y maquetación de libros de texto</span>
+          </li>
+          <li class="flex items-start gap-2">
+            <span class="text-gold-600 font-bold">•</span>
+            <span>Diseño de portadas e identidad visual de colecciones</span>
+          </li>
+          <li class="flex items-start gap-2">
+            <span class="text-gold-600 font-bold">•</span>
+            <span>Diseño curricular por niveles de competencias</span>
+          </li>
+          <li class="flex items-start gap-2">
+            <span class="text-gold-600 font-bold">•</span>
+            <span>Construcción de pruebas estandarizadas tipo Saber</span>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Categoría 4 -->
+      <div class="bg-white rounded-2xl p-6 border border-slate-200/90 shadow-sm space-y-4">
+        <div class="w-10 h-10 rounded-xl bg-slate-800 text-white flex items-center justify-center font-mono text-xs font-bold">
+          &lt;/&gt;
+        </div>
+        <h3 class="font-bold text-navy-950 text-base">Entornos, Web e IA Educativa</h3>
+        <ul class="space-y-2.5 text-sm text-slate-600">
+          <li class="flex items-start gap-2">
+            <span class="text-cyanmath-600 font-bold">•</span>
+            <span>Entornos GNU/Linux y control de versiones editoriales</span>
+          </li>
+          <li class="flex items-start gap-2">
+            <span class="text-cyanmath-600 font-bold">•</span>
+            <span>Integración pedagógica y ética de IA generativa</span>
+          </li>
+          <li class="flex items-start gap-2">
+            <span class="text-cyanmath-600 font-bold">•</span>
+            <span>Desarrollo de recursos web interactivos (BigVee)</span>
+          </li>
+          <li class="flex items-start gap-2">
+            <span class="text-cyanmath-600 font-bold">•</span>
+            <span>Gestión de plataformas escolares de datos</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. CONTACTO Y PIE DE PÁGINA -->
+  <footer id="contacto" class="bg-navy-950 text-ivory-50 pt-16 pb-12">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 pb-12 border-b border-slate-800">
+        
+        <!-- Información de contacto directa -->
+        <div class="lg:col-span-6 space-y-6">
+          <div>
+            <span class="font-mono text-xs uppercase tracking-widest text-gold-400">Contacto Profesional &amp; Editorial</span>
+            <h2 class="font-serif text-2xl sm:text-3xl font-bold text-white mt-1">Conectemos para proyectos académicos y editoriales</h2>
+            <p class="text-slate-400 text-sm sm:text-base mt-3 leading-relaxed">
+              Disponible para autoría de textos escolares, dirección y revisión editorial en matemáticas, capacitación docente en LaTeX/TikZ y consultoría en innovación educativa con IA.
+            </p>
+          </div>
+
+          <div class="space-y-4">
+            <!-- Correo con botón de copia -->
+            <div class="bg-navy-900/90 border border-slate-800 rounded-xl p-4 flex flex-wrap items-center justify-between gap-3">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-lg bg-cyanmath-500/15 text-cyanmath-500 flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                  </svg>
+                </div>
+                <div>
+                  <span class="text-xs text-slate-400 block">Correo editorial</span>
+                  <a href="mailto:yeison.pizarro.editor@gmail.com" id="email-text" class="font-mono text-sm sm:text-base text-white hover:text-gold-400 transition">
+                    yeison.pizarro.editor@gmail.com
+                  </a>
+                </div>
+              </div>
+
+              <button onclick="copyEmail()" class="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-xs font-medium text-slate-200 transition cursor-pointer no-print">
+                Copiar correo
+              </button>
+            </div>
+
+            <!-- Sitio Web -->
+            <div class="bg-navy-900/90 border border-slate-800 rounded-xl p-4 flex items-center justify-between gap-3">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-lg bg-gold-500/15 text-gold-400 flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9" />
+                  </svg>
+                </div>
+                <div>
+                  <span class="text-xs text-slate-400 block">Plataforma Educativa &amp; Editorial</span>
+                  <a href="https://www.bigvee.com.co" target="_blank" rel="noopener noreferrer" class="font-mono text-sm sm:text-base text-white hover:text-gold-400 transition">
+                    www.bigvee.com.co
+                  </a>
+                </div>
+              </div>
+              <span class="font-mono text-xs text-slate-400 hidden sm:inline">BigVee</span>
+            </div>
+
+            <!-- Ubicación -->
+            <div class="flex items-center gap-3 text-sm text-slate-400 px-1">
+              <svg class="w-4 h-4 text-gold-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+              </svg>
+              <span>Chía, Cundinamarca, Colombia</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Formulario rápido de mensaje -->
+        <div class="lg:col-span-6 no-print">
+          <form onsubmit="handleContactSubmit(event)" class="bg-navy-900 border border-slate-800 rounded-2xl p-6 space-y-4">
+            <h3 class="font-serif text-lg font-bold text-white">Enviar mensaje directo</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="sender-name" class="block text-xs font-medium text-slate-400 mb-1">Nombre / Institución</label>
+                <input type="text" id="sender-name" required placeholder="Ej. Editorial / Colegio" class="w-full px-3.5 py-2.5 rounded-lg bg-navy-950 border border-slate-700 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-cyanmath-500" />
+              </div>
+              <div>
+                <label for="sender-email" class="block text-xs font-medium text-slate-400 mb-1">Correo electrónico</label>
+                <input type="email" id="sender-email" required placeholder="nombre@dominio.com" class="w-full px-3.5 py-2.5 rounded-lg bg-navy-950 border border-slate-700 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-cyanmath-500" />
+              </div>
+            </div>
+            <div>
+              <label for="sender-subject" class="block text-xs font-medium text-slate-400 mb-1">Asunto</label>
+              <select id="sender-subject" class="w-full px-3.5 py-2.5 rounded-lg bg-navy-950 border border-slate-700 text-sm text-white focus:outline-none focus:border-cyanmath-500">
+                <option value="Cotización / Catálogo Colecciones Bigvee">Catálogo de colecciones (Razonarte / Contextos)</option>
+                <option value="Autoría o Edición Académica">Autoría o revisión editorial en matemáticas</option>
+                <option value="Formación en LaTeX / TikZ / GeoGebra">Capacitación en LaTeX, TikZ o GeoGebra</option>
+                <option value="Otro proyecto académico">Otro proyecto académico</option>
+              </select>
+            </div>
+            <div>
+              <label for="sender-msg" class="block text-xs font-medium text-slate-400 mb-1">Mensaje</label>
+              <textarea id="sender-msg" rows="3" required placeholder="Describe brevemente tu requerimiento editorial o académico..." class="w-full px-3.5 py-2 rounded-lg bg-navy-950 border border-slate-700 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-cyanmath-500"></textarea>
+            </div>
+            <button type="submit" class="w-full py-2.5 px-4 rounded-xl bg-gold-500 hover:bg-gold-400 text-navy-950 font-semibold text-sm transition cursor-pointer">
+              Preparar correo de contacto
+            </button>
+          </form>
+        </div>
+      </div>
+
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+        <p>© 2026 Yeison Fabian Pizarro Morales — Editorial Bigvee. Todos los derechos reservados.</p>
+        <p class="font-mono">Compuesto con rigor matemático • Chía, Colombia</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL DE FICHA TÉCNICA DE OBRAS -->
+  <div id="work-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-navy-950/70 backdrop-blur-sm p-4 no-print" onclick="closeModalOnBackdrop(event)">
+    <div class="bg-white rounded-2xl max-w-2xl w-full max-h-[90vh] overflow-y-auto shadow-2xl border border-slate-200">
+      <div class="p-6 sm:p-8">
+        <div class="flex items-start justify-between gap-4 border-b border-slate-200 pb-4">
+          <div>
+            <span id="modal-badge" class="font-mono text-xs px-2.5 py-1 rounded bg-navy-900/10 text-navy-900 font-semibold"></span>
+            <h3 id="modal-title" class="font-serif text-xl sm:text-2xl font-bold text-navy-950 mt-2"></h3>
+            <p id="modal-subtitle" class="text-sm text-slate-500 mt-0.5"></p>
+          </div>
+          <button onclick="closeModal()" class="p-2 rounded-lg text-slate-400 hover:text-slate-700 hover:bg-slate-100 transition cursor-pointer" aria-label="Cerrar ventana">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+
+        <div id="modal-body" class="py-5 space-y-4 text-sm text-slate-700 leading-relaxed">
+          <!-- Contenido dinámico -->
+        </div>
+
+        <div class="pt-4 border-t border-slate-200 flex justify-end gap-3">
+          <button onclick="closeModal()" class="px-4 py-2 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-800 text-sm font-medium transition cursor-pointer">
+            Cerrar ficha
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- NOTIFICACIÓN TOAST -->
+  <div id="toast" class="fixed bottom-5 right-5 z-50 hidden items-center gap-2.5 px-4 py-3 rounded-xl bg-navy-900 text-white text-sm shadow-lg border border-slate-700 no-print">
+    <svg class="w-4 h-4 text-gold-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+    </svg>
+    <span id="toast-message">Acción completada</span>
+  </div>
+
+  <!-- SCRIPTS DE INTERACTIVIDAD -->
+  <script>
+    // Menú móvil
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    // Cerrar menú móvil al hacer clic en un enlace
+    mobileMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+    });
+
+    // Filtrado de obras del portafolio
+    function filterWorks(category, btnElement) {
+      document.querySelectorAll('.filter-btn').forEach(btn => {
+        btn.classList.remove('bg-navy-900', 'text-white');
+        btn.classList.add('bg-white', 'text-slate-700', 'border', 'border-slate-200');
+      });
+      btnElement.classList.remove('bg-white', 'text-slate-700', 'border', 'border-slate-200');
+      btnElement.classList.add('bg-navy-900', 'text-white');
+
+      document.querySelectorAll('.work-card').forEach(card => {
+        if (category === 'all' || card.dataset.category === category) {
+          card.classList.remove('hidden');
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+    }
+
+    // Datos detallados de fichas técnicas
+    const worksData = {
+      razonarte: {
+        badge: 'Colección Escolar • 6 Tomos (Grados 6.º a 11.º)',
+        title: 'Razonarte: Aprende, razona y crea. El arte de pensar en matemáticas',
+        subtitle: 'Editorial Bigvee — Chía, Cundinamarca, Colombia (Primera edición, 2026)',
+        html: `
+          <div class="bg-ivory-100 p-4 rounded-xl border border-ivory-200">
+            <p class="font-semibold text-navy-950">Cita bibliográfica (APA 7.ª ed.):</p>
+            <p class="font-mono text-xs text-slate-700 mt-1">Pizarro Morales, Y. F. (Dir. y Aut.). (2026). <em>Colección Razonarte: Aprende, razona y crea. El arte de pensar en matemáticas</em> (1.ª ed., Vols. 1–6: Grados 6.º a 11.º). Editorial Bigvee.</p>
+          </div>
+          <p><strong>Rol desempeñado:</strong> Autor principal y director editorial general.</p>
+          <p><strong>Estructura pedagógica:</strong> Cada tomo (como el volumen de Grado 6.º de 388 páginas) se organiza en unidades temáticas y 44 fichas de trabajo progresivo que equilibran el rigor conceptual con la ejercitación contextualizada.</p>
+          <ul class="list-disc pl-5 space-y-1.5 text-slate-600">
+            <li><strong>Ejes curriculares:</strong> Aritmética, teoría de números, álgebra, geometría euclidiana y analítica, trigonometría, cálculo diferencial e integral, estadística y probabilidad.</li>
+            <li><strong>Desarrollo del pensamiento lógico:</strong> Secciones dedicadas a matemáticas recreativas, conteo de figuras, sucesiones, distribuciones numéricas, cuadros de decisiones y operadores arbitrarios.</li>
+            <li><strong>Soporte docente:</strong> Incluye solucionario completo para verificación rápida en el aula.</li>
+          </ul>
+        `
+      },
+      contextos: {
+        badge: 'Colección Escolar • 6 Tomos (Grados 6.º a 11.º)',
+        title: 'Colección Contextos Matemáticos',
+        subtitle: 'Editorial Bigvee — Chía, Cundinamarca, Colombia (Primera edición, 2026)',
+        html: `
+          <div class="bg-ivory-100 p-4 rounded-xl border border-ivory-200">
+            <p class="font-semibold text-navy-950">Cita bibliográfica (APA 7.ª ed.):</p>
+            <p class="font-mono text-xs text-slate-700 mt-1">Pizarro Morales, Y. F. (2026). <em>Colección Contextos Matemáticos</em> (1.ª ed., Vols. 1–6: Grados 6.º a 11.º). Editorial Bigvee.</p>
+          </div>
+          <p><strong>Rol desempeñado:</strong> Autor único, autoeditor integral (LaTeX/TikZ) y diseñador de portada.</p>
+          <p><strong>Innovación didáctica:</strong> Responde a la pregunta <em>«¿Para qué me sirven las matemáticas?»</em> articulando situaciones cotidianas con un sistema gradual de <strong>7 niveles de habilidades</strong>:</p>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs bg-slate-50 p-3.5 rounded-xl border border-slate-200">
+            <div>1. Comunicación matemática</div>
+            <div>2. Representación gráfica y simbólica</div>
+            <div>3. Planteamiento de problemas</div>
+            <div>4. Razonamiento lógico</div>
+            <div>5. Modelación de situaciones reales</div>
+            <div>6. Argumentación y justificación</div>
+            <div class="sm:col-span-2 font-semibold text-navy-900">7. Resolución de problemas no rutinarios</div>
+          </div>
+          <p><strong>Eje transversal «Pon a prueba la IA»:</strong> Sección pionera donde el estudiante actúa como auditor matemático frente a respuestas generadas por inteligencia artificial, detectando errores de cálculo o jerarquía y fomentando la ética académica.</p>
+        `
+      },
+      ciudadanos: {
+        badge: 'Proyecto Curricular • 2006–2018',
+        title: 'Matemáticas para Formar Ciudadanos',
+        subtitle: 'Iniciativa pedagógica de integración matemática y formación ciudadana',
+        html: `
+          <p><strong>Rol desempeñado:</strong> Autor, investigador en aula y desarrollador de material didáctico.</p>
+          <p>Proyecto educativo desarrollado durante doce años (2006–2018) con el propósito de transformar la enseñanza tradicional de las matemáticas en una herramienta de comprensión social, financiera, estadística y ciudadana.</p>
+          <ul class="list-disc pl-5 space-y-1.5 text-slate-600">
+            <li>Diseño de talleres basados en problemáticas reales de consumo, presupuesto, estadística pública y análisis crítico de información.</li>
+            <li>Articulación de competencias matemáticas con competencias ciudadanas en educación básica y media.</li>
+          </ul>
+        `
+      },
+      tikz: {
+        badge: 'Edición Técnica & Gráficos Vectoriales',
+        title: 'Curso Completo de TikZ-Euclide y Edición Científica',
+        subtitle: 'Programación de geometría vectorial y maquetación en LaTeX',
+        html: `
+          <p><strong>Rol desempeñado:</strong> Autor técnico, programador en TeX/TikZ y diseñador editorial.</p>
+          <p>Desarrollo de guías prácticas y manuales de referencia para docentes, investigadores y editores que requieren construir figuras geométricas de alta precisión tipográfica directamente desde código fuente.</p>
+          <ul class="list-disc pl-5 space-y-1.5 text-slate-600">
+            <li>Construcciones euclidianas exactas: circunferencias inscritas/circunscritas, transformaciones geométricas, lugares geométricos y marcaje de ángulos con <code class="font-mono text-xs bg-slate-100 px-1 rounded">tkz-euclide</code>.</li>
+            <li>Integración con GeoGebra y Maxima para la generación automatizada de gráficos y talleres evaluativos.</li>
+          </ul>
+        `
+      }
+    };
+
+    function openModal(key) {
+      const data = worksData[key];
+      if (!data) return;
+      document.getElementById('modal-badge').textContent = data.badge;
+      document.getElementById('modal-title').textContent = data.title;
+      document.getElementById('modal-subtitle').textContent = data.subtitle;
+      document.getElementById('modal-body').innerHTML = data.html;
+
+      const modal = document.getElementById('work-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeModal() {
+      const modal = document.getElementById('work-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function closeModalOnBackdrop(event) {
+      if (event.target.id === 'work-modal') {
+        closeModal();
+      }
+    }
+
+    // Copiar correo al portapapeles (compatible con iframes)
+    function copyEmail() {
+      const email = 'yeison.pizarro.editor@gmail.com';
+      const tempInput = document.createElement('input');
+      tempInput.value = email;
+      document.body.appendChild(tempInput);
+      tempInput.select();
+      document.execCommand('copy');
+      document.body.removeChild(tempInput);
+      showToast('Correo copiado: ' + email);
+    }
+
+    // Preparar correo desde el formulario
+    function handleContactSubmit(e) {
+      e.preventDefault();
+      const name = document.getElementById('sender-name').value.trim();
+      const email = document.getElementById('sender-email').value.trim();
+      const subject = document.getElementById('sender-subject').value;
+      const msg = document.getElementById('sender-msg').value.trim();
+
+      const body = encodeURIComponent(`Hola Yeison,\n\nSoy ${name} (${email}).\n\n${msg}\n\nSaludos cordiales.`);
+      const mailtoUrl = `mailto:yeison.pizarro.editor@gmail.com?subject=${encodeURIComponent(subject)}&body=${body}`;
+      window.location.href = mailtoUrl;
+      showToast('Abriendo cliente de correo con tu mensaje...');
+    }
+
+    function showToast(message) {
+      const toast = document.getElementById('toast');
+      document.getElementById('toast-message').textContent = message;
+      toast.classList.remove('hidden');
+      toast.classList.add('flex');
+      setTimeout(() => {
+        toast.classList.add('hidden');
+        toast.classList.remove('flex');
+      }, 3500);
+    }
+  </script>
+</body>
+</html>
