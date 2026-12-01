@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" width="400" height="320" role="img" aria-label="Transformaciones en el plano: reflexión axial y rotación de 90 grados">
+  <rect x="0" y="0" width="400" height="320" fill="#ffffff" />
+  <defs>
+  <style>
+    .grid-faint { stroke: #e2e8f0; stroke-width: 0.7; }
+    .grid-dot { stroke: #cbd5e1; stroke-width: 0.75; stroke-dasharray: 1.5 2.5; }
+    .axis { stroke: #0f1f3d; stroke-width: 1.55; fill: none; }
+    .edge { stroke: #0f1f3d; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin-edge { stroke: #334155; stroke-width: 1.15; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dashed { stroke: #64748b; stroke-width: 1.15; stroke-dasharray: 4 3; fill: none; stroke-linecap: round; }
+    .cyan-line { stroke: #0891b2; stroke-width: 2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .gold-line { stroke: #b89225; stroke-width: 2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .red-line { stroke: #e11d48; stroke-width: 2.1; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .txt-math { font-family: 'Playfair Display', Georgia, serif; font-style: italic; font-size: 13px; fill: #0f1f3d; }
+    .txt-roman { font-family: 'Playfair Display', Georgia, serif; font-size: 13px; fill: #0f1f3d; }
+    .txt-ui { font-family: 'Inter', system-ui, sans-serif; font-size: 11px; fill: #334155; }
+    .txt-mono { font-family: 'JetBrains Mono', monospace; font-size: 10px; fill: #475569; }
+    .txt-title { font-family: 'Inter', system-ui, sans-serif; font-size: 11.5px; font-weight: 600; fill: #0f1f3d; }
+  </style>
+
+  <marker id="arrNavy" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="6" markerHeight="5" orient="auto">
+    <path d="M0,0 L10,4 L0,8 L2.5,4 Z" fill="#0f1f3d" />
+  </marker>
+  <marker id="arrCyan" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="6" markerHeight="5" orient="auto">
+    <path d="M0,0 L10,4 L0,8 L2.5,4 Z" fill="#0891b2" />
+  </marker>
+  <marker id="arrGold" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="6" markerHeight="5" orient="auto">
+    <path d="M0,0 L10,4 L0,8 L2.5,4 Z" fill="#b89225" />
+  </marker>
+  <marker id="arrRed" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="6" markerHeight="5" orient="auto">
+    <path d="M0,0 L10,4 L0,8 L2.5,4 Z" fill="#e11d48" />
+  </marker>
+</defs>
+
+  <g class="grid-faint">
+    <line x1="70" y1="42" x2="70" y2="262" /><line x1="96" y1="42" x2="96" y2="262" /><line x1="122" y1="42" x2="122" y2="262" /><line x1="148" y1="42" x2="148" y2="262" /><line x1="174" y1="42" x2="174" y2="262" /><line x1="226" y1="42" x2="226" y2="262" /><line x1="252" y1="42" x2="252" y2="262" /><line x1="278" y1="42" x2="278" y2="262" /><line x1="304" y1="42" x2="304" y2="262" /><line x1="330" y1="42" x2="330" y2="262" />
+    <line x1="65" y1="256" x2="335" y2="256" /><line x1="65" y1="230" x2="335" y2="230" /><line x1="65" y1="204" x2="335" y2="204" /><line x1="65" y1="178" x2="335" y2="178" /><line x1="65" y1="126" x2="335" y2="126" /><line x1="65" y1="100" x2="335" y2="100" /><line x1="65" y1="74" x2="335" y2="74" /><line x1="65" y1="48" x2="335" y2="48" />
+  </g>
+  <line x1="58" y1="152" x2="345" y2="152" class="axis" marker-end="url(#arrNavy)" />
+  <line x1="200" y1="268" x2="200" y2="34" class="axis" marker-end="url(#arrNavy)" />
+  <polygon points="226,126 278,126 252,61" fill="#38bdf8" fill-opacity="0.45" stroke="#0891b2" stroke-width="1.8" stroke-linejoin="round" />
+  <polygon points="174,126 122,126 148,61" fill="#fbbf24" fill-opacity="0.45" stroke="#b89225" stroke-width="1.8" stroke-linejoin="round" />
+  <polygon points="226,178 226,230 291,204" fill="#fb7185" fill-opacity="0.45" stroke="#e11d48" stroke-width="1.8" stroke-linejoin="round" />
+  <!-- Flecha de reflexión -->
+  <path d="M 252 94.8 Q 200 81.8 148 94.8" fill="none" stroke="#0f1f3d" stroke-width="1.3" stroke-dasharray="3 2" marker-end="url(#arrNavy)" />
+  <!-- Arco de rotación 90° -->
+  <path d="M 265 113 A 75.39999999999999 75.39999999999999 0 0 1 239 217" fill="none" stroke="#e11d48" stroke-width="1.3" stroke-dasharray="3 2" marker-end="url(#arrRed)" />
+  <text x="252" y="55.8" text-anchor="middle" class="txt-mono" style="fill:#0e7490;">Original</text>
+  <text x="148" y="55.8" text-anchor="middle" class="txt-mono" style="fill:#967418;">Reflexión</text>
+  <text x="259.8" y="240.39999999999998" text-anchor="middle" class="txt-mono" style="fill:#e11d48;">Rotación 90°</text>
+  <text x="200" y="298" text-anchor="middle" class="txt-ui">Isometrías en ℝ²: simetría axial y rotación</text>
+
+</svg>

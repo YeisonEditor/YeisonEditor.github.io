@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" width="400" height="320" role="img" aria-label="Teorema del ángulo central e inscrito en la circunferencia">
+  <rect x="0" y="0" width="400" height="320" fill="#ffffff" />
+  <defs>
+  <style>
+    .grid-faint { stroke: #e2e8f0; stroke-width: 0.7; }
+    .grid-dot { stroke: #cbd5e1; stroke-width: 0.75; stroke-dasharray: 1.5 2.5; }
+    .axis { stroke: #0f1f3d; stroke-width: 1.55; fill: none; }
+    .edge { stroke: #0f1f3d; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin-edge { stroke: #334155; stroke-width: 1.15; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dashed { stroke: #64748b; stroke-width: 1.15; stroke-dasharray: 4 3; fill: none; stroke-linecap: round; }
+    .cyan-line { stroke: #0891b2; stroke-width: 2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .gold-line { stroke: #b89225; stroke-width: 2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .red-line { stroke: #e11d48; stroke-width: 2.1; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .txt-math { font-family: 'Playfair Display', Georgia, serif; font-style: italic; font-size: 13px; fill: #0f1f3d; }
+    .txt-roman { font-family: 'Playfair Display', Georgia, serif; font-size: 13px; fill: #0f1f3d; }
+    .txt-ui { font-family: 'Inter', system-ui, sans-serif; font-size: 11px; fill: #334155; }
+    .txt-mono { font-family: 'JetBrains Mono', monospace; font-size: 10px; fill: #475569; }
+    .txt-title { font-family: 'Inter', system-ui, sans-serif; font-size: 11.5px; font-weight: 600; fill: #0f1f3d; }
+  </style>
+
+  <marker id="arrNavy" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="6" markerHeight="5" orient="auto">
+    <path d="M0,0 L10,4 L0,8 L2.5,4 Z" fill="#0f1f3d" />
+  </marker>
+  <marker id="arrCyan" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="6" markerHeight="5" orient="auto">
+    <path d="M0,0 L10,4 L0,8 L2.5,4 Z" fill="#0891b2" />
+  </marker>
+  <marker id="arrGold" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="6" markerHeight="5" orient="auto">
+    <path d="M0,0 L10,4 L0,8 L2.5,4 Z" fill="#b89225" />
+  </marker>
+  <marker id="arrRed" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="6" markerHeight="5" orient="auto">
+    <path d="M0,0 L10,4 L0,8 L2.5,4 Z" fill="#e11d48" />
+  </marker>
+</defs>
+
+  <circle cx="200" cy="148" r="98" fill="#f8fafc" stroke="#0f1f3d" stroke-width="1.9" />
+  <!-- Ángulo central 2α -->
+  <path d="M 200 148 L 119.72 204.21 A 98 98 0 0 0 280.28 204.21 Z" fill="#0891b2" fill-opacity="0.12" />
+  <line x1="200" y1="148" x2="119.72" y2="204.21" class="cyan-line" />
+  <line x1="200" y1="148" x2="280.28" y2="204.21" class="cyan-line" />
+  <!-- Ángulo inscrito α -->
+  <line x1="174.64" y1="53.34" x2="119.72" y2="204.21" class="red-line" />
+  <line x1="174.64" y1="53.34" x2="280.28" y2="204.21" class="red-line" />
+  <!-- Arcos de ángulos -->
+  <path d="M 180.34 161.77 A 24 24 0 0 0 219.66 161.77" fill="#0891b2" fill-opacity="0.3" stroke="#0891b2" stroke-width="1.5" />
+  <circle cx="200" cy="148" r="3.6" fill="#0f1f3d" />
+  <circle cx="119.72" cy="204.21" r="3.6" fill="#0f1f3d" />
+  <circle cx="280.28" cy="204.21" r="3.6" fill="#0f1f3d" />
+  <circle cx="174.64" cy="53.34" r="3.6" fill="#e11d48" />
+  <text x="207" y="144" class="txt-math">O</text>
+  <text x="103.72" y="212.21" class="txt-math">A</text>
+  <text x="288.28" y="212.21" class="txt-math">B</text>
+  <text x="164.64" y="44.34" class="txt-math" style="fill:#e11d48;">P</text>
+  <text x="200" y="188" text-anchor="middle" class="txt-math" style="fill:#0e7490;">2α</text>
+  <text x="176.64" y="87.34" text-anchor="middle" class="txt-math" style="fill:#e11d48;">α</text>
+  <text x="200" y="295" text-anchor="middle" class="txt-ui">Ángulo central (<tspan font-style="italic">2α</tspan>) e inscrito (<tspan font-style="italic">α</tspan>)</text>
+
+</svg>

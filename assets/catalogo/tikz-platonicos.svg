@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-535 -140 1070 320" width="1070" height="320" role="img" aria-label="Los cinco sólidos platónicos: tetraedro, cubo, octaedro, dodecaedro e icosaedro">
+  <rect x="-535" y="-140" width="1070" height="320" fill="#ffffff" />
+
+  <defs>
+    <style>
+      .face-f { fill: #d4e8f7; stroke: #d4e8f7; stroke-width: 0.6; stroke-linejoin: round; }
+      .face-s { fill: #a7cde8; stroke: #a7cde8; stroke-width: 0.6; stroke-linejoin: round; }
+      .face-t { fill: #eaf4fc; stroke: #eaf4fc; stroke-width: 0.6; stroke-linejoin: round; }
+      .hidden-edge { fill: none; stroke: #647c99; stroke-width: 1.05; stroke-dasharray: 3.5 3; stroke-linecap: round; }
+      .vis-edge { fill: none; stroke: #0f1f3d; stroke-width: 1.85; stroke-linecap: round; stroke-linejoin: round; }
+      .lbl-title { font-family: 'Inter', system-ui, sans-serif; font-size: 16px; font-weight: 600; fill: #0f1f3d; text-anchor: middle; }
+      .lbl-sub { font-family: 'JetBrains Mono', monospace; font-size: 13px; fill: #5f7189; text-anchor: middle; }
+    </style>
+  </defs>
+
+  <!-- Geometría en coordenadas TikZ (1 unidad = 70 px, y invertido) -->
+  <g transform="scale(70, -70)">
+
+    <!-- 1. Tetraedro -->
+    <polygon class="face-s" points="-6.307,-0.539 -6,0.97 -6.619,-0.151" />
+    <polygon class="face-f" points="-5.075,-0.28 -6,0.97 -6.307,-0.539" />
+    <g transform="scale(0.0142857, -0.0142857)">
+      <line class="hidden-edge" x1="-463.33" y1="10.57" x2="-355.25" y2="19.6" />
+      <path class="vis-edge" d="M-355.25,19.6 L-441.49,37.73 L-463.33,10.57 M-355.25,19.6 L-420,-67.9 L-441.49,37.73 M-463.33,10.57 L-420,-67.9" />
+    </g>
+
+    <!-- 2. Cubo -->
+    <polygon class="face-t" points="-3.266,0.373 -2.228,0.496 -2.734,0.747 -3.772,0.625" />
+    <polygon class="face-s" points="-3.772,-0.496 -3.266,-0.747 -3.266,0.373 -3.772,0.625" />
+    <polygon class="face-f" points="-3.266,-0.747 -2.228,-0.625 -2.228,0.496 -3.266,0.373" />
+    <g transform="scale(0.0142857, -0.0142857)">
+      <path class="hidden-edge" d="M-191.38,26.11 L-264.04,34.72 M-191.38,-52.29 L-191.38,26.11 M-155.96,43.75 L-191.38,26.11" />
+      <path class="vis-edge" d="M-228.62,52.29 L-155.96,43.75 L-155.96,-34.72 L-228.62,-26.11 Z M-264.04,34.72 L-264.04,-43.75 L-191.38,-52.29 L-155.96,-34.72 M-264.04,34.72 L-228.62,52.29 M-228.62,-26.11 L-264.04,-43.75" />
+    </g>
+
+    <!-- 3. Octaedro -->
+    <polygon class="face-f" points="0.438,-0.217 0,-0.97 0.899,0.106" />
+    <polygon class="face-t" points="0.438,-0.217 0.899,0.106 0,0.97" />
+    <polygon class="face-f" points="0.438,-0.217 -0.899,-0.106 0,-0.97" />
+    <polygon class="face-t" points="0.438,-0.217 0,0.97 -0.899,-0.106" />
+    <g transform="scale(0.0142857, -0.0142857)">
+      <path class="hidden-edge" d="M-30.66,-15.19 L0,-67.9 M62.93,-7.42 L-30.66,-15.19 M-30.66,-15.19 L-62.93,7.42 M-30.66,-15.19 L0,67.9" />
+      <path class="vis-edge" d="M30.66,15.19 L62.93,-7.42 L0,-67.9 Z M0,-67.9 L-62.93,7.42 L30.66,15.19 M-62.93,7.42 L0,67.9 L30.66,15.19 M0,67.9 L62.93,-7.42" />
+    </g>
+
+    <!-- 4. Dodecaedro -->
+    <polygon class="face-s" points="2.734,-0.747 2.317,-0.177 2.004,-0.021 2.228,-0.496 2.679,-0.944" />
+    <polygon class="face-f" points="3.41,-0.549 2.734,-0.747 2.679,-0.944 3.321,-0.869 3.772,-0.625" />
+    <polygon class="face-t" points="2.734,0.373 2.679,0.869 2.228,0.625 2.004,-0.021 2.317,-0.177" />
+    <polygon class="face-f" points="3.772,0.496 3.41,0.143 3.41,-0.549 3.772,-0.625 3.996,0.021" />
+    <polygon class="face-t" points="3.772,0.496 3.321,0.944 2.679,0.869 2.734,0.373 3.41,0.143" />
+    <polygon class="face-f" points="3.41,0.143 2.734,0.373 2.317,-0.177 2.734,-0.747 3.41,-0.549" />
+    <g transform="scale(0.0142857, -0.0142857)">
+      <path class="hidden-edge" d="M279.72,-1.47 L257.81,-12.39 L228.62,-52.29 L232.47,-66.08 M232.47,60.83 L228.62,26.11 L257.81,-12.39 M228.62,26.11 L181.3,10.01 L181.3,-38.43 L228.62,-52.29 M181.3,-38.43 L155.96,-43.75 M155.96,34.72 L181.3,10.01" />
+      <path class="vis-edge" d="M264.04,-34.72 L238.7,-10.01 L238.7,38.43 L264.04,43.75 L279.72,-1.47 Z M232.47,-66.08 L264.04,-34.72 M232.47,-66.08 L187.53,-60.83 L191.38,-26.11 L238.7,-10.01 M191.38,-26.11 L162.19,12.39 L191.38,52.29 L238.7,38.43 M191.38,52.29 L187.53,66.08 L232.47,60.83 L264.04,43.75 M155.96,-43.75 L187.53,-60.83 M155.96,-43.75 L140.28,1.47 L162.19,12.39 M140.28,1.47 L155.96,34.72 L187.53,66.08" />
+    </g>
+
+    <!-- 5. Icosaedro -->
+    <polygon class="face-f" points="6.373,-0.695 5.527,-0.881 6.473,-0.77" />
+    <polygon class="face-f" points="6.373,-0.695 6.473,-0.77 6.995,-0.024" />
+    <polygon class="face-s" points="5.466,-0.205 5.005,0.024 5.527,-0.881" />
+    <polygon class="face-t" points="6.373,0.325 6.995,-0.024 6.473,0.881" />
+    <polygon class="face-t" points="5.527,0.77 5.005,0.024 5.466,-0.205" />
+    <polygon class="face-t" points="6.373,0.325 6.473,0.881 5.527,0.77" />
+    <polygon class="face-f" points="5.466,-0.205 5.527,-0.881 6.373,-0.695" />
+    <polygon class="face-f" points="6.373,0.325 6.373,-0.695 6.995,-0.024" />
+    <polygon class="face-t" points="6.373,0.325 5.527,0.77 5.466,-0.205" />
+    <polygon class="face-f" points="6.373,0.325 5.466,-0.205 6.373,-0.695" />
+    <g transform="scale(0.0142857, -0.0142857)">
+      <path class="hidden-edge" d="M453.11,53.9 L457.38,-14.35 L489.65,1.68 M457.38,-14.35 L453.11,-61.67 M457.38,-14.35 L393.89,-48.65 L453.11,-61.67 M393.89,-48.65 L386.89,-53.9 M393.89,-48.65 L350.35,-1.68 M393.89,22.75 L453.11,53.9 M386.89,61.67 L393.89,22.75 L350.35,-1.68 M393.89,-48.65 L393.89,22.75 L457.38,-14.35" />
+      <path class="vis-edge" d="M446.11,-22.75 L446.11,48.65 L489.65,1.68 Z M489.65,1.68 L453.11,-61.67 L446.11,-22.75 M453.11,-61.67 L386.89,-53.9 L446.11,-22.75 M386.89,-53.9 L382.62,14.35 L446.11,-22.75 M382.62,14.35 L446.11,48.65 L453.11,53.9 L489.65,1.68 M350.35,-1.68 L386.89,-53.9 M350.35,-1.68 L382.62,14.35 L350.35,-1.68 M350.35,-1.68 L386.89,61.67 L382.62,14.35 M386.89,61.67 L446.11,48.65 M386.89,61.67 L453.11,53.9" />
+    </g>
+  </g>
+
+  <!-- Etiquetas -->
+  <text x="-420" y="96" class="lbl-title">Tetraedro</text>
+  <text x="-420" y="122" class="lbl-sub">4 caras</text>
+
+  <text x="-210" y="96" class="lbl-title">Cubo</text>
+  <text x="-210" y="122" class="lbl-sub">6 caras</text>
+
+  <text x="0" y="96" class="lbl-title">Octaedro</text>
+  <text x="0" y="122" class="lbl-sub">8 caras</text>
+
+  <text x="210" y="96" class="lbl-title">Dodecaedro</text>
+  <text x="210" y="122" class="lbl-sub">12 caras</text>
+
+  <text x="420" y="96" class="lbl-title">Icosaedro</text>
+  <text x="420" y="122" class="lbl-sub">20 caras</text>
+</svg>

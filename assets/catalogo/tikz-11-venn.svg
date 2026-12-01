@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" width="400" height="320" role="img" aria-label="Diagrama de Venn de tres conjuntos con intersección triple">
+  <rect x="0" y="0" width="400" height="320" fill="#ffffff" />
+  <defs>
+  <style>
+    .grid-faint { stroke: #e2e8f0; stroke-width: 0.7; }
+    .grid-dot { stroke: #cbd5e1; stroke-width: 0.75; stroke-dasharray: 1.5 2.5; }
+    .axis { stroke: #0f1f3d; stroke-width: 1.55; fill: none; }
+    .edge { stroke: #0f1f3d; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin-edge { stroke: #334155; stroke-width: 1.15; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dashed { stroke: #64748b; stroke-width: 1.15; stroke-dasharray: 4 3; fill: none; stroke-linecap: round; }
+    .cyan-line { stroke: #0891b2; stroke-width: 2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .gold-line { stroke: #b89225; stroke-width: 2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .red-line { stroke: #e11d48; stroke-width: 2.1; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .txt-math { font-family: 'Playfair Display', Georgia, serif; font-style: italic; font-size: 13px; fill: #0f1f3d; }
+    .txt-roman { font-family: 'Playfair Display', Georgia, serif; font-size: 13px; fill: #0f1f3d; }
+    .txt-ui { font-family: 'Inter', system-ui, sans-serif; font-size: 11px; fill: #334155; }
+    .txt-mono { font-family: 'JetBrains Mono', monospace; font-size: 10px; fill: #475569; }
+    .txt-title { font-family: 'Inter', system-ui, sans-serif; font-size: 11.5px; font-weight: 600; fill: #0f1f3d; }
+  </style>
+
+  <marker id="arrNavy" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="6" markerHeight="5" orient="auto">
+    <path d="M0,0 L10,4 L0,8 L2.5,4 Z" fill="#0f1f3d" />
+  </marker>
+  <marker id="arrCyan" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="6" markerHeight="5" orient="auto">
+    <path d="M0,0 L10,4 L0,8 L2.5,4 Z" fill="#0891b2" />
+  </marker>
+  <marker id="arrGold" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="6" markerHeight="5" orient="auto">
+    <path d="M0,0 L10,4 L0,8 L2.5,4 Z" fill="#b89225" />
+  </marker>
+  <marker id="arrRed" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="6" markerHeight="5" orient="auto">
+    <path d="M0,0 L10,4 L0,8 L2.5,4 Z" fill="#e11d48" />
+  </marker>
+</defs>
+
+  <rect x="42" y="28" width="316" height="240" rx="10" fill="#f8fafc" stroke="#0f1f3d" stroke-width="1.6" />
+  <text x="56" y="48" class="txt-math" style="font-weight:700;">U</text>
+  <circle cx="162" cy="122" r="68" fill="#38bdf8" fill-opacity="0.28" stroke="#0891b2" stroke-width="1.8" />
+  <circle cx="238" cy="122" r="68" fill="#fbbf24" fill-opacity="0.28" stroke="#b89225" stroke-width="1.8" />
+  <circle cx="200" cy="185" r="68" fill="#fb7185" fill-opacity="0.28" stroke="#e11d48" stroke-width="1.8" />
+  <!-- Etiquetas -->
+  <text x="115" y="75" class="txt-math" style="fill:#0e7490;font-size:15px;">A</text>
+  <text x="275" y="75" class="txt-math" style="fill:#967418;font-size:15px;">B</text>
+  <text x="200" y="242" text-anchor="middle" class="txt-math" style="fill:#be123c;font-size:15px;">C</text>
+  <!-- Cardinalidades -->
+  <text x="132" y="116" text-anchor="middle" class="txt-mono">12</text>
+  <text x="268" y="116" text-anchor="middle" class="txt-mono">9</text>
+  <text x="200" y="216" text-anchor="middle" class="txt-mono">11</text>
+  <text x="200" y="102" text-anchor="middle" class="txt-mono">5</text>
+  <text x="166" y="168" text-anchor="middle" class="txt-mono">4</text>
+  <text x="234" y="168" text-anchor="middle" class="txt-mono">6</text>
+  <text x="200" y="148" text-anchor="middle" class="txt-mono" style="fill:#0f1f3d;font-weight:700;">3</text>
+  <text x="336" y="255" text-anchor="end" class="txt-mono">fuera: 7</text>
+  <text x="200" y="298" text-anchor="middle" class="txt-ui">Teoría de conjuntos: <tspan font-style="italic">n(A ∩ B ∩ C) = 3</tspan></text>
+
+</svg>

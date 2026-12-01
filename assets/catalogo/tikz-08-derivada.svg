@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" width="400" height="320" role="img" aria-label="Interpretación geométrica de la derivada: secante y tangente">
+  <rect x="0" y="0" width="400" height="320" fill="#ffffff" />
+  <defs>
+  <style>
+    .grid-faint { stroke: #e2e8f0; stroke-width: 0.7; }
+    .grid-dot { stroke: #cbd5e1; stroke-width: 0.75; stroke-dasharray: 1.5 2.5; }
+    .axis { stroke: #0f1f3d; stroke-width: 1.55; fill: none; }
+    .edge { stroke: #0f1f3d; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin-edge { stroke: #334155; stroke-width: 1.15; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dashed { stroke: #64748b; stroke-width: 1.15; stroke-dasharray: 4 3; fill: none; stroke-linecap: round; }
+    .cyan-line { stroke: #0891b2; stroke-width: 2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .gold-line { stroke: #b89225; stroke-width: 2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .red-line { stroke: #e11d48; stroke-width: 2.1; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .txt-math { font-family: 'Playfair Display', Georgia, serif; font-style: italic; font-size: 13px; fill: #0f1f3d; }
+    .txt-roman { font-family: 'Playfair Display', Georgia, serif; font-size: 13px; fill: #0f1f3d; }
+    .txt-ui { font-family: 'Inter', system-ui, sans-serif; font-size: 11px; fill: #334155; }
+    .txt-mono { font-family: 'JetBrains Mono', monospace; font-size: 10px; fill: #475569; }
+    .txt-title { font-family: 'Inter', system-ui, sans-serif; font-size: 11.5px; font-weight: 600; fill: #0f1f3d; }
+  </style>
+
+  <marker id="arrNavy" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="6" markerHeight="5" orient="auto">
+    <path d="M0,0 L10,4 L0,8 L2.5,4 Z" fill="#0f1f3d" />
+  </marker>
+  <marker id="arrCyan" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="6" markerHeight="5" orient="auto">
+    <path d="M0,0 L10,4 L0,8 L2.5,4 Z" fill="#0891b2" />
+  </marker>
+  <marker id="arrGold" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="6" markerHeight="5" orient="auto">
+    <path d="M0,0 L10,4 L0,8 L2.5,4 Z" fill="#b89225" />
+  </marker>
+  <marker id="arrRed" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="6" markerHeight="5" orient="auto">
+    <path d="M0,0 L10,4 L0,8 L2.5,4 Z" fill="#e11d48" />
+  </marker>
+</defs>
+
+  <line x1="32" y1="240" x2="365" y2="240" class="axis" marker-end="url(#arrNavy)" />
+  <line x1="52" y1="265" x2="52" y2="32" class="axis" marker-end="url(#arrNavy)" />
+  <!-- Incrementos -->
+  <polygon points="127,183.63 267,183.63 267,29.34" fill="#fde68a" fill-opacity="0.45" />
+  <line x1="127" y1="183.63" x2="267" y2="183.63" class="dashed" />
+  <line x1="267" y1="183.63" x2="267" y2="29.34" class="dashed" />
+  <line x1="127" y1="240" x2="127" y2="183.63" class="grid-dot" />
+  <line x1="267" y1="240" x2="267" y2="29.34" class="grid-dot" />
+  <!-- Secante y tangente -->
+  <line x1="92" y1="222.19" x2="302" y2="-9.23" class="cyan-line" stroke-dasharray="5 3" />
+  <line x1="62.00" y1="220.68" x2="247.00" y2="115.23" class="red-line" />
+  <!-- Curva -->
+  <polyline points="67,204.15 72,203.48 77,202.63 82,201.58 87,200.34 92,198.92 97,197.31 102,195.50 107,193.50 112,191.32 117,188.94 122,186.38 127,183.63 132,180.68 137,177.55 142,174.22 147,170.70 152,167.00 157,163.10 162,159.02 167,154.75 172,150.28 177,145.63 182,140.78 187,135.75 192,130.52 197,125.10 202,119.50 207,113.70 212,107.72 217,101.55 222,95.18 227,88.63 232,81.88 237,74.95 242,67.82 247,60.50 252,53.00 257,45.31 262,37.42 267,29.34 272,21.08 277,12.63 282,3.98 287,-4.85 292,-13.88 297,-23.10 302,-32.50 307,-42.10 312,-51.88" stroke="#0f1f3d" stroke-width="2.2" fill="none" />
+  <circle cx="127" cy="183.63" r="4" fill="#e11d48" />
+  <circle cx="267" cy="29.34" r="4" fill="#0891b2" />
+  <text x="115" y="175.63" class="txt-math" style="fill:#e11d48;">P</text>
+  <text x="253" y="21.34" class="txt-math" style="fill:#0891b2;">Q</text>
+  <text x="127" y="255" text-anchor="middle" class="txt-math">x₀</text>
+  <text x="267" y="255" text-anchor="middle" class="txt-math">x₀ + h</text>
+  <text x="197" y="197.63" text-anchor="middle" class="txt-mono">Δx = h</text>
+  <text x="273" y="106.48" class="txt-mono">Δy</text>
+  <text x="200" y="298" text-anchor="middle" class="txt-ui">Derivada: <tspan font-style="italic">f'(x₀) = lím</tspan> (secante → tangente)</text>
+
+</svg>

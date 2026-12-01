@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" width="400" height="320" role="img" aria-label="Grafo completo K5 ponderado con árbol generador mínimo">
+  <rect x="0" y="0" width="400" height="320" fill="#ffffff" />
+  <defs>
+  <style>
+    .grid-faint { stroke: #e2e8f0; stroke-width: 0.7; }
+    .grid-dot { stroke: #cbd5e1; stroke-width: 0.75; stroke-dasharray: 1.5 2.5; }
+    .axis { stroke: #0f1f3d; stroke-width: 1.55; fill: none; }
+    .edge { stroke: #0f1f3d; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .thin-edge { stroke: #334155; stroke-width: 1.15; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dashed { stroke: #64748b; stroke-width: 1.15; stroke-dasharray: 4 3; fill: none; stroke-linecap: round; }
+    .cyan-line { stroke: #0891b2; stroke-width: 2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .gold-line { stroke: #b89225; stroke-width: 2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .red-line { stroke: #e11d48; stroke-width: 2.1; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .txt-math { font-family: 'Playfair Display', Georgia, serif; font-style: italic; font-size: 13px; fill: #0f1f3d; }
+    .txt-roman { font-family: 'Playfair Display', Georgia, serif; font-size: 13px; fill: #0f1f3d; }
+    .txt-ui { font-family: 'Inter', system-ui, sans-serif; font-size: 11px; fill: #334155; }
+    .txt-mono { font-family: 'JetBrains Mono', monospace; font-size: 10px; fill: #475569; }
+    .txt-title { font-family: 'Inter', system-ui, sans-serif; font-size: 11.5px; font-weight: 600; fill: #0f1f3d; }
+  </style>
+
+  <marker id="arrNavy" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="6" markerHeight="5" orient="auto">
+    <path d="M0,0 L10,4 L0,8 L2.5,4 Z" fill="#0f1f3d" />
+  </marker>
+  <marker id="arrCyan" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="6" markerHeight="5" orient="auto">
+    <path d="M0,0 L10,4 L0,8 L2.5,4 Z" fill="#0891b2" />
+  </marker>
+  <marker id="arrGold" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="6" markerHeight="5" orient="auto">
+    <path d="M0,0 L10,4 L0,8 L2.5,4 Z" fill="#b89225" />
+  </marker>
+  <marker id="arrRed" viewBox="0 0 10 8" refX="8" refY="4" markerWidth="6" markerHeight="5" orient="auto">
+    <path d="M0,0 L10,4 L0,8 L2.5,4 Z" fill="#e11d48" />
+  </marker>
+</defs>
+
+  <line x1="200.00" y1="56.00" x2="287.50" y2="119.57" stroke="#0891b2" stroke-width="2.6" />
+    <circle cx="243.75" cy="87.79" r="8" fill="#ffffff" stroke="#0891b2" stroke-width="1" /><text x="243.75" y="91.29" text-anchor="middle" class="txt-mono" style="fill:#0e7490;font-weight:700;">4</text>
+  <line x1="287.50" y1="119.57" x2="254.08" y2="222.43" stroke="#0891b2" stroke-width="2.6" />
+    <circle cx="270.79" cy="171.00" r="8" fill="#ffffff" stroke="#0891b2" stroke-width="1" /><text x="270.79" y="174.50" text-anchor="middle" class="txt-mono" style="fill:#0e7490;font-weight:700;">2</text>
+  <line x1="254.08" y1="222.43" x2="145.92" y2="222.43" stroke="#cbd5e1" stroke-width="1.3" />
+    
+  <line x1="145.92" y1="222.43" x2="112.50" y2="119.57" stroke="#0891b2" stroke-width="2.6" />
+    <circle cx="129.21" cy="171.00" r="8" fill="#ffffff" stroke="#0891b2" stroke-width="1" /><text x="129.21" y="174.50" text-anchor="middle" class="txt-mono" style="fill:#0e7490;font-weight:700;">3</text>
+  <line x1="112.50" y1="119.57" x2="200.00" y2="56.00" stroke="#cbd5e1" stroke-width="1.3" />
+    
+  <line x1="200.00" y1="56.00" x2="254.08" y2="222.43" stroke="#cbd5e1" stroke-width="1.3" />
+    
+  <line x1="200.00" y1="56.00" x2="145.92" y2="222.43" stroke="#cbd5e1" stroke-width="1.3" />
+    
+  <line x1="287.50" y1="119.57" x2="145.92" y2="222.43" stroke="#cbd5e1" stroke-width="1.3" />
+    
+  <line x1="287.50" y1="119.57" x2="112.50" y2="119.57" stroke="#0891b2" stroke-width="2.6" />
+    <circle cx="200.00" cy="119.57" r="8" fill="#ffffff" stroke="#0891b2" stroke-width="1" /><text x="200.00" y="123.07" text-anchor="middle" class="txt-mono" style="fill:#0e7490;font-weight:700;">1</text>
+  <line x1="254.08" y1="222.43" x2="112.50" y2="119.57" stroke="#cbd5e1" stroke-width="1.3" />
+    
+  <circle cx="200.00" cy="56.00" r="14" fill="#0f1f3d" stroke="#ffffff" stroke-width="2" /><text x="200.00" y="60.00" text-anchor="middle" class="txt-mono" style="fill:#ffffff;font-weight:700;">v1</text>
+  <circle cx="287.50" cy="119.57" r="14" fill="#0f1f3d" stroke="#ffffff" stroke-width="2" /><text x="287.50" y="123.57" text-anchor="middle" class="txt-mono" style="fill:#ffffff;font-weight:700;">v2</text>
+  <circle cx="254.08" cy="222.43" r="14" fill="#0f1f3d" stroke="#ffffff" stroke-width="2" /><text x="254.08" y="226.43" text-anchor="middle" class="txt-mono" style="fill:#ffffff;font-weight:700;">v3</text>
+  <circle cx="145.92" cy="222.43" r="14" fill="#0f1f3d" stroke="#ffffff" stroke-width="2" /><text x="145.92" y="226.43" text-anchor="middle" class="txt-mono" style="fill:#ffffff;font-weight:700;">v4</text>
+  <circle cx="112.50" cy="119.57" r="14" fill="#0f1f3d" stroke="#ffffff" stroke-width="2" /><text x="112.50" y="123.57" text-anchor="middle" class="txt-mono" style="fill:#ffffff;font-weight:700;">v5</text>
+  <text x="200" y="295" text-anchor="middle" class="txt-ui">Teoría de grafos: <tspan font-style="italic">K₅</tspan> y árbol recubridor mínimo</text>
+
+</svg>
