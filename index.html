@@ -109,6 +109,7 @@
         <div class="hidden md:flex items-center space-x-7 text-sm font-medium text-slate-600">
           <a href="#perfil" class="hover:text-navy-900 transition">Perfil</a>
           <a href="#portafolio" class="hover:text-navy-900 transition">Producción Editorial</a>
+          <a href="#catalogo" class="hover:text-navy-900 transition">Catálogo</a>
           <a href="#trayectoria" class="hover:text-navy-900 transition">Trayectoria</a>
           <a href="#habilidades" class="hover:text-navy-900 transition">Ecosistema Técnico</a>
           <a href="#contacto" class="hover:text-navy-900 transition">Contacto</a>
@@ -136,6 +137,7 @@
     <div id="mobile-menu" class="hidden md:hidden border-t border-slate-200 bg-ivory-50 px-4 pt-2 pb-4 space-y-1">
       <a href="#perfil" class="block px-3 py-2 rounded-md text-base font-medium text-slate-700 hover:bg-slate-200/50">Perfil</a>
       <a href="#portafolio" class="block px-3 py-2 rounded-md text-base font-medium text-slate-700 hover:bg-slate-200/50">Producción Editorial</a>
+      <a href="#catalogo" class="block px-3 py-2 rounded-md text-base font-medium text-slate-700 hover:bg-slate-200/50">Catálogo Visual</a>
       <a href="#trayectoria" class="block px-3 py-2 rounded-md text-base font-medium text-slate-700 hover:bg-slate-200/50">Trayectoria</a>
       <a href="#habilidades" class="block px-3 py-2 rounded-md text-base font-medium text-slate-700 hover:bg-slate-200/50">Ecosistema Técnico</a>
       <a href="#contacto" class="block px-3 py-2 rounded-md text-base font-medium text-slate-700 hover:bg-slate-200/50">Contacto</a>
@@ -417,6 +419,180 @@
         </div>
       </article>
 
+    </div>
+  </section>
+
+  <!-- 3. CATÁLOGO VISUAL: MUESTRAS DE DISEÑO EDITORIAL -->
+  <section id="catalogo" class="relative py-16 sm:py-24 bg-navy-950 border-y border-navy-800 overflow-hidden no-print">
+    <div class="pointer-events-none absolute inset-0 opacity-[0.07]" aria-hidden="true"
+         style="background-image: radial-gradient(#ffffff 1px, transparent 1px); background-size: 26px 26px;"></div>
+
+    <div class="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+        <div>
+          <span class="font-mono text-xs uppercase tracking-widest text-gold-400 font-semibold">Catálogo visual · Muestras de imprenta</span>
+          <h2 class="font-serif text-2xl sm:text-4xl font-bold text-ivory-50 mt-1">Así se ve lo que diseño</h2>
+          <p class="text-slate-400 mt-2 max-w-2xl text-sm sm:text-base">
+            Páginas finales, cubiertas y láminas extraídas de las maquetas originales: figuras TikZ, ilustración vectorial,
+            retículas editoriales y color listo para imprenta.
+          </p>
+        </div>
+        <div class="flex flex-wrap gap-2 font-mono text-[11px]">
+          <span class="px-3 py-1.5 rounded-full border border-white/15 text-ivory-200/80">Libros de texto</span>
+          <span class="px-3 py-1.5 rounded-full border border-white/15 text-ivory-200/80">Fichas de trabajo</span>
+          <span class="px-3 py-1.5 rounded-full border border-white/15 text-ivory-200/80">Arte matemático</span>
+        </div>
+      </div>
+
+
+      <figure class="mb-4 sm:mb-6">
+        <button type="button"
+                class="group relative block w-full text-left rounded-2xl overflow-hidden bg-navy-900 ring-1 ring-white/10 hover:ring-gold-500/60 shadow-2xl shadow-black/40 transition cursor-zoom-in"
+                onclick="openLightbox('assets/catalogo/contextos-desplegada.webp', 'Contextos 9.º — cubierta desplegada', 'Editorial Bigvee · 2026')"
+                aria-label="Ampliar: Contextos 9º cubierta desplegada">
+          <img src="assets/catalogo/contextos-desplegada.webp" width="1500" height="939" loading="lazy" decoding="async"
+               alt="Cubierta desplegada del libro Contextos Matemáticos 9º: contracubierta, lomo y portada con ilustración de baloncesto."
+               class="w-full h-auto block transition duration-700 group-hover:scale-[1.02]" />
+          <span class="pointer-events-none absolute inset-0 bg-gradient-to-t from-navy-950/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition"></span>
+        </button>
+        <figcaption class="mt-3 flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
+          <span class="text-sm text-ivory-100"><span class="font-mono text-[10px] uppercase tracking-widest text-gold-400 mr-2">Prueba de imprenta</span> Cubierta desplegada — contracubierta, lomo y portada</span>
+          <span class="font-mono text-[10px] uppercase tracking-widest text-slate-500">Contextos 9.º · Editorial Bigvee 2026</span>
+        </figcaption>
+      </figure>
+
+      <div class="columns-1 sm:columns-2 lg:columns-3 gap-3 sm:gap-4">
+        <figure class="mb-3 sm:mb-4 break-inside-avoid">
+          <button type="button"
+                  class="group relative block w-full text-left rounded-xl overflow-hidden bg-navy-900 ring-1 ring-white/10 hover:ring-gold-500/60 shadow-lg shadow-black/30 transition cursor-zoom-in"
+                  onclick="openLightbox('assets/catalogo/contextos-integradas.webp', 'Áreas entre curvas y sólidos de revolución', 'Contextos 11.º · Figuras TikZ')"
+                  aria-label="Ampliar: Áreas entre curvas y sólidos de revolución">
+            <img src="assets/catalogo/contextos-integradas.webp" width="900" height="1165" alt="Página de cálculo integral con áreas entre curvas y un sólido de revolución en 3D." loading="lazy" decoding="async"
+                 class="w-full h-auto block transition duration-500 group-hover:scale-[1.03]" />
+            <span class="pointer-events-none absolute inset-0 bg-gradient-to-t from-navy-950/95 via-navy-950/15 to-transparent opacity-0 group-hover:opacity-100 transition duration-300"></span>
+            <figcaption class="pointer-events-none absolute inset-x-0 bottom-0 p-3 sm:p-4 translate-y-2 opacity-0 group-hover:opacity-100 group-hover:translate-y-0 transition duration-300">
+              <span class="font-mono text-[10px] uppercase tracking-widest text-gold-400">Contextos 11.º · Figuras TikZ</span>
+              <span class="block text-sm font-semibold text-white leading-snug mt-0.5">Áreas entre curvas y sólidos de revolución</span>
+            </figcaption>
+          </button>
+        </figure>
+        <figure class="mb-3 sm:mb-4 break-inside-avoid">
+          <button type="button"
+                  class="group relative block w-full text-left rounded-xl overflow-hidden bg-navy-900 ring-1 ring-white/10 hover:ring-gold-500/60 shadow-lg shadow-black/30 transition cursor-zoom-in"
+                  onclick="openLightbox('assets/catalogo/razonarte-portada.webp', 'Razonarte — tomo 6.º', 'Editorial Bigvee · 2026')"
+                  aria-label="Ampliar: Razonarte — tomo 6.º">
+            <img src="assets/catalogo/razonarte-portada.webp" width="1000" height="773" alt="Cubierta de la colección Razonarte, tomo de grado sexto." loading="lazy" decoding="async"
+                 class="w-full h-auto block transition duration-500 group-hover:scale-[1.03]" />
+            <span class="pointer-events-none absolute inset-0 bg-gradient-to-t from-navy-950/95 via-navy-950/15 to-transparent opacity-0 group-hover:opacity-100 transition duration-300"></span>
+            <figcaption class="pointer-events-none absolute inset-x-0 bottom-0 p-3 sm:p-4 translate-y-2 opacity-0 group-hover:opacity-100 group-hover:translate-y-0 transition duration-300">
+              <span class="font-mono text-[10px] uppercase tracking-widest text-gold-400">Editorial Bigvee · 2026</span>
+              <span class="block text-sm font-semibold text-white leading-snug mt-0.5">Razonarte — tomo 6.º</span>
+            </figcaption>
+          </button>
+        </figure>
+        <figure class="mb-3 sm:mb-4 break-inside-avoid">
+          <button type="button"
+                  class="group relative block w-full text-left rounded-xl overflow-hidden bg-navy-900 ring-1 ring-white/10 hover:ring-gold-500/60 shadow-lg shadow-black/30 transition cursor-zoom-in"
+                  onclick="openLightbox('assets/catalogo/cromaterra-portada.webp', 'Cromaterra — cubierta', 'Coloreo matemático · 50 láminas')"
+                  aria-label="Ampliar: Cromaterra — cubierta">
+            <img src="assets/catalogo/cromaterra-portada.webp" width="900" height="1222" alt="Cubierta de Cromaterra con un pavo real ilustrado y clave de color." loading="lazy" decoding="async"
+                 class="w-full h-auto block transition duration-500 group-hover:scale-[1.03]" />
+            <span class="pointer-events-none absolute inset-0 bg-gradient-to-t from-navy-950/95 via-navy-950/15 to-transparent opacity-0 group-hover:opacity-100 transition duration-300"></span>
+            <figcaption class="pointer-events-none absolute inset-x-0 bottom-0 p-3 sm:p-4 translate-y-2 opacity-0 group-hover:opacity-100 group-hover:translate-y-0 transition duration-300">
+              <span class="font-mono text-[10px] uppercase tracking-widest text-gold-400">Coloreo matemático · 50 láminas</span>
+              <span class="block text-sm font-semibold text-white leading-snug mt-0.5">Cromaterra — cubierta</span>
+            </figcaption>
+          </button>
+        </figure>
+        <figure class="mb-3 sm:mb-4 break-inside-avoid">
+          <button type="button"
+                  class="group relative block w-full text-left rounded-xl overflow-hidden bg-navy-900 ring-1 ring-white/10 hover:ring-gold-500/60 shadow-lg shadow-black/30 transition cursor-zoom-in"
+                  onclick="openLightbox('assets/catalogo/contextos-conjuntos.webp', 'Conjuntos en contexto real', 'Contextos 6.º · Unidad 1')"
+                  aria-label="Ampliar: Conjuntos en contexto real">
+            <img src="assets/catalogo/contextos-conjuntos.webp" width="900" height="1165" alt="Página de teoría de conjuntos con diagramas de Venn y un contexto de fútbol." loading="lazy" decoding="async"
+                 class="w-full h-auto block transition duration-500 group-hover:scale-[1.03]" />
+            <span class="pointer-events-none absolute inset-0 bg-gradient-to-t from-navy-950/95 via-navy-950/15 to-transparent opacity-0 group-hover:opacity-100 transition duration-300"></span>
+            <figcaption class="pointer-events-none absolute inset-x-0 bottom-0 p-3 sm:p-4 translate-y-2 opacity-0 group-hover:opacity-100 group-hover:translate-y-0 transition duration-300">
+              <span class="font-mono text-[10px] uppercase tracking-widest text-gold-400">Contextos 6.º · Unidad 1</span>
+              <span class="block text-sm font-semibold text-white leading-snug mt-0.5">Conjuntos en contexto real</span>
+            </figcaption>
+          </button>
+        </figure>
+        <figure class="mb-3 sm:mb-4 break-inside-avoid">
+          <button type="button"
+                  class="group relative block w-full text-left rounded-xl overflow-hidden bg-navy-900 ring-1 ring-white/10 hover:ring-gold-500/60 shadow-lg shadow-black/30 transition cursor-zoom-in"
+                  onclick="openLightbox('assets/catalogo/cromaterra-bici.webp', 'Lámina «Vintage Bicycle»', 'Cromaterra · Reto 02')"
+                  aria-label="Ampliar: Lámina «Vintage Bicycle»">
+            <img src="assets/catalogo/cromaterra-bici.webp" width="900" height="1165" alt="Lámina para colorear de una bicicleta vintage con clave numérica de color." loading="lazy" decoding="async"
+                 class="w-full h-auto block transition duration-500 group-hover:scale-[1.03]" />
+            <span class="pointer-events-none absolute inset-0 bg-gradient-to-t from-navy-950/95 via-navy-950/15 to-transparent opacity-0 group-hover:opacity-100 transition duration-300"></span>
+            <figcaption class="pointer-events-none absolute inset-x-0 bottom-0 p-3 sm:p-4 translate-y-2 opacity-0 group-hover:opacity-100 group-hover:translate-y-0 transition duration-300">
+              <span class="font-mono text-[10px] uppercase tracking-widest text-gold-400">Cromaterra · Reto 02</span>
+              <span class="block text-sm font-semibold text-white leading-snug mt-0.5">Lámina «Vintage Bicycle»</span>
+            </figcaption>
+          </button>
+        </figure>
+        <figure class="mb-3 sm:mb-4 break-inside-avoid">
+          <button type="button"
+                  class="group relative block w-full text-left rounded-xl overflow-hidden bg-navy-900 ring-1 ring-white/10 hover:ring-gold-500/60 shadow-lg shadow-black/30 transition cursor-zoom-in"
+                  onclick="openLightbox('assets/catalogo/contextos-unidad.webp', 'Unidad: áreas y volúmenes', 'Contextos 9.º · Apertura')"
+                  aria-label="Ampliar: Unidad: áreas y volúmenes">
+            <img src="assets/catalogo/contextos-unidad.webp" width="900" height="1165" alt="Apertura de unidad sobre áreas y volúmenes con bloques ilustrados." loading="lazy" decoding="async"
+                 class="w-full h-auto block transition duration-500 group-hover:scale-[1.03]" />
+            <span class="pointer-events-none absolute inset-0 bg-gradient-to-t from-navy-950/95 via-navy-950/15 to-transparent opacity-0 group-hover:opacity-100 transition duration-300"></span>
+            <figcaption class="pointer-events-none absolute inset-x-0 bottom-0 p-3 sm:p-4 translate-y-2 opacity-0 group-hover:opacity-100 group-hover:translate-y-0 transition duration-300">
+              <span class="font-mono text-[10px] uppercase tracking-widest text-gold-400">Contextos 9.º · Apertura</span>
+              <span class="block text-sm font-semibold text-white leading-snug mt-0.5">Unidad: áreas y volúmenes</span>
+            </figcaption>
+          </button>
+        </figure>
+        <figure class="mb-3 sm:mb-4 break-inside-avoid">
+          <button type="button"
+                  class="group relative block w-full text-left rounded-xl overflow-hidden bg-navy-900 ring-1 ring-white/10 hover:ring-gold-500/60 shadow-lg shadow-black/30 transition cursor-zoom-in"
+                  onclick="openLightbox('assets/catalogo/stained-glass.webp', 'Vidriera «Macaw and Cacao»', 'Stained Glass Wonders · Reto 01')"
+                  aria-label="Ampliar: Vidriera «Macaw and Cacao»">
+            <img src="assets/catalogo/stained-glass.webp" width="900" height="1165" alt="Lámina de vidriera con una guacamaya y cacao para colorear por números." loading="lazy" decoding="async"
+                 class="w-full h-auto block transition duration-500 group-hover:scale-[1.03]" />
+            <span class="pointer-events-none absolute inset-0 bg-gradient-to-t from-navy-950/95 via-navy-950/15 to-transparent opacity-0 group-hover:opacity-100 transition duration-300"></span>
+            <figcaption class="pointer-events-none absolute inset-x-0 bottom-0 p-3 sm:p-4 translate-y-2 opacity-0 group-hover:opacity-100 group-hover:translate-y-0 transition duration-300">
+              <span class="font-mono text-[10px] uppercase tracking-widest text-gold-400">Stained Glass Wonders · Reto 01</span>
+              <span class="block text-sm font-semibold text-white leading-snug mt-0.5">Vidriera «Macaw and Cacao»</span>
+            </figcaption>
+          </button>
+        </figure>
+        <figure class="mb-3 sm:mb-4 break-inside-avoid">
+          <button type="button"
+                  class="group relative block w-full text-left rounded-xl overflow-hidden bg-navy-900 ring-1 ring-white/10 hover:ring-gold-500/60 shadow-lg shadow-black/30 transition cursor-zoom-in"
+                  onclick="openLightbox('assets/catalogo/razonarte-ficha.webp', 'Ficha: conjuntos y notación', 'Razonarte 6.º · Ficha 2')"
+                  aria-label="Ampliar: Ficha: conjuntos y notación">
+            <img src="assets/catalogo/razonarte-ficha.webp" width="1000" height="773" alt="Ficha de trabajo sobre conjuntos, pertenencia y notación." loading="lazy" decoding="async"
+                 class="w-full h-auto block transition duration-500 group-hover:scale-[1.03]" />
+            <span class="pointer-events-none absolute inset-0 bg-gradient-to-t from-navy-950/95 via-navy-950/15 to-transparent opacity-0 group-hover:opacity-100 transition duration-300"></span>
+            <figcaption class="pointer-events-none absolute inset-x-0 bottom-0 p-3 sm:p-4 translate-y-2 opacity-0 group-hover:opacity-100 group-hover:translate-y-0 transition duration-300">
+              <span class="font-mono text-[10px] uppercase tracking-widest text-gold-400">Razonarte 6.º · Ficha 2</span>
+              <span class="block text-sm font-semibold text-white leading-snug mt-0.5">Ficha: conjuntos y notación</span>
+            </figcaption>
+          </button>
+        </figure>
+        <figure class="mb-3 sm:mb-4 break-inside-avoid">
+          <button type="button"
+                  class="group relative block w-full text-left rounded-xl overflow-hidden bg-navy-900 ring-1 ring-white/10 hover:ring-gold-500/60 shadow-lg shadow-black/30 transition cursor-zoom-in"
+                  onclick="openLightbox('assets/catalogo/tangramania.webp', 'Reto Tangram «Bird»', 'Tangramania · Reto 01')"
+                  aria-label="Ampliar: Reto Tangram «Bird»">
+            <img src="assets/catalogo/tangramania.webp" width="850" height="851" alt="Reto Tangram con piezas numeradas y descomposición de una figura." loading="lazy" decoding="async"
+                 class="w-full h-auto block transition duration-500 group-hover:scale-[1.03]" />
+            <span class="pointer-events-none absolute inset-0 bg-gradient-to-t from-navy-950/95 via-navy-950/15 to-transparent opacity-0 group-hover:opacity-100 transition duration-300"></span>
+            <figcaption class="pointer-events-none absolute inset-x-0 bottom-0 p-3 sm:p-4 translate-y-2 opacity-0 group-hover:opacity-100 group-hover:translate-y-0 transition duration-300">
+              <span class="font-mono text-[10px] uppercase tracking-widest text-gold-400">Tangramania · Reto 01</span>
+              <span class="block text-sm font-semibold text-white leading-snug mt-0.5">Reto Tangram «Bird»</span>
+            </figcaption>
+          </button>
+        </figure>
+      </div>
+
+      <p class="mt-7 font-mono text-[11px] text-slate-500 text-center">
+        Pulsa cualquier muestra para verla ampliada · Archivos vectoriales compuestos en LaTeX, TikZ e Inkscape
+      </p>
     </div>
   </section>
 
@@ -804,6 +980,22 @@
     </div>
   </div>
 
+  <!-- VISOR DE MUESTRAS DEL CATÁLOGO -->
+  <div id="lightbox" class="fixed inset-0 z-[60] hidden items-center justify-center bg-navy-950/95 backdrop-blur-sm p-4 sm:p-8 no-print" role="dialog" aria-modal="true" aria-label="Vista ampliada de la muestra" onclick="closeLightboxOnBackdrop(event)">
+    <button type="button" onclick="closeLightbox()" class="absolute top-4 right-4 sm:top-6 sm:right-6 w-10 h-10 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center transition" aria-label="Cerrar vista ampliada">
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+      </svg>
+    </button>
+    <figure class="max-w-5xl w-full flex flex-col items-center gap-3">
+      <img id="lightbox-img" src="" alt="" class="max-h-[78vh] w-auto max-w-full object-contain rounded-lg shadow-2xl bg-white" />
+      <figcaption class="text-center px-2">
+        <span id="lightbox-meta" class="font-mono text-[10px] sm:text-[11px] uppercase tracking-widest text-gold-400"></span>
+        <span id="lightbox-title" class="block text-sm sm:text-base font-semibold text-white mt-0.5"></span>
+      </figcaption>
+    </figure>
+  </div>
+
   <!-- NOTIFICACIÓN TOAST -->
   <div id="toast" class="fixed bottom-5 right-5 z-50 hidden items-center gap-2.5 px-4 py-3 rounded-xl bg-navy-900 text-white text-sm shadow-lg border border-slate-700 no-print">
     <svg class="w-4 h-4 text-gold-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -939,6 +1131,38 @@
         closeModal();
       }
     }
+
+    // Visor ampliado del catálogo visual
+    function openLightbox(src, title, meta) {
+      const lb = document.getElementById('lightbox');
+      const img = document.getElementById('lightbox-img');
+      img.src = src;
+      img.alt = title;
+      document.getElementById('lightbox-title').textContent = title;
+      document.getElementById('lightbox-meta').textContent = meta;
+      lb.classList.remove('hidden');
+      lb.classList.add('flex');
+      document.body.classList.add('overflow-hidden');
+    }
+
+    function closeLightbox() {
+      const lb = document.getElementById('lightbox');
+      if (lb.classList.contains('hidden')) return;
+      lb.classList.add('hidden');
+      lb.classList.remove('flex');
+      document.body.classList.remove('overflow-hidden');
+    }
+
+    function closeLightboxOnBackdrop(event) {
+      if (event.target.id === 'lightbox') closeLightbox();
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        closeLightbox();
+        closeModal();
+      }
+    });
 
     // Copiar correo al portapapeles (compatible con iframes)
     function copyEmail() {
